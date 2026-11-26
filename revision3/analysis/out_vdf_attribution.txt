@@ -1,0 +1,86 @@
+{
+ "low": {
+  "median_between_host_round_spread_ms": 30.059024750000106,
+  "median_between_host_vdf_spread_ms": 2.6140867500000002,
+  "median_ratio_vdf_spread_to_round_spread": 0.09110714465711112,
+  "per_block_corr_vdf_vs_round_across_hosts": {
+   "median": -0.04083276527258771,
+   "min": -0.8217171636319304,
+   "max": 0.8277025627164906
+  },
+  "per_block_slope_round_on_vdf": {
+   "median": -0.43256649755629795,
+   "min": -11.130736595616767,
+   "max": 12.995237759501986
+  },
+  "host_median_vdf_ms_over_blocks": {
+   "virginia1": 30.3,
+   "virginia2": 30.3,
+   "virginia3": 30.0,
+   "ireland": 28.1,
+   "tokyo": 27.8,
+   "sydney": 28.2,
+   "mumbai": 28.1
+  },
+  "host_median_round_ms_over_blocks": {
+   "virginia1": 960.7,
+   "virginia2": 961.0,
+   "virginia3": 961.0,
+   "ireland": 967.9,
+   "tokyo": 970.0,
+   "sydney": 953.1,
+   "mumbai": 956.2
+  }
+ },
+ "paced": {
+  "median_between_host_round_spread_ms": 146.44899775000022,
+  "median_between_host_vdf_spread_ms": 8.760525749999942,
+  "median_ratio_vdf_spread_to_round_spread": 0.057890363088251774,
+  "per_block_corr_vdf_vs_round_across_hosts": {
+   "median": 0.46329548852642266,
+   "min": -0.12862891306624694,
+   "max": 0.9302449712828531
+  },
+  "per_block_slope_round_on_vdf": {
+   "median": 9.819791924608392,
+   "min": -2.9676675835781876,
+   "max": 23.465307901590425
+  },
+  "host_median_vdf_ms_over_blocks": {
+   "virginia1": 2824.8,
+   "virginia2": 2824.8,
+   "virginia3": 2825.7,
+   "ireland": 2826.4,
+   "tokyo": 2827.8,
+   "sydney": 2824.3,
+   "mumbai": 2832.0
+  },
+  "host_median_round_ms_over_blocks": {
+   "virginia1": 4240.2,
+   "virginia2": 4236.6,
+   "virginia3": 4238.2,
+   "ireland": 4291.5,
+   "tokyo": 4309.1,
+   "sydney": 4374.9,
+   "mumbai": 4364.8
+  }
+ },
+ "stage_medians_ms": {
+  "low": {
+   "body": 10.7,
+   "vdf": 28.9,
+   "node_ready": 14.8,
+   "consensus": 910.0,
+   "round": 966.5,
+   "n_rounds": 35000
+  },
+  "paced": {
+   "body": 10.6,
+   "vdf": 2826.6,
+   "node_ready": 14.1,
+   "consensus": 1465.9,
+   "round": 4319.3,
+   "n_rounds": 35000
+  }
+ }
+}

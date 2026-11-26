@@ -1,0 +1,308 @@
+{
+  "validated": true,
+  "mode": "rounds",
+  "hosts": {
+    "virginia1": {
+      "rounds": 250,
+      "view_zero_rounds": 250,
+      "recovery_rounds": 0,
+      "median_ms": 4238.8366585,
+      "p95_ms": 5005.944935699999,
+      "view_zero_median_ms": 4238.8366585,
+      "view_zero_p95_ms": 5005.944935699999,
+      "vdf_median_ms": 2824.966061,
+      "payloads_per_second": 232.2777349121365,
+      "measurement_begin_ns": 47963600452012,
+      "measurement_end_ns": 49065729332754,
+      "events": {
+        "before_measurement": {
+          "start_observed": 1
+        },
+        "during_measurement": {},
+        "after_measurement": {
+          "peer_connection_closed": 3,
+          "stop_observed": 1
+        }
+      },
+      "telemetry": {
+        "samples": 1217,
+        "samples_in_measurement": 1102,
+        "sample_errors": 0,
+        "max_rss_fraction": 0.014531625035428404,
+        "min_mem_available_fraction": 0.8934578174270608,
+        "max_queue_fraction": 0.002685546875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_bytes": 51479388160,
+        "min_disk_free_fraction": 0.627145265783545
+      }
+    },
+    "virginia2": {
+      "rounds": 250,
+      "view_zero_rounds": 250,
+      "recovery_rounds": 0,
+      "median_ms": 4246.1873915,
+      "p95_ms": 5002.6795199,
+      "view_zero_median_ms": 4246.1873915,
+      "view_zero_p95_ms": 5002.6795199,
+      "vdf_median_ms": 2825.5104845,
+      "payloads_per_second": 232.28024930639566,
+      "measurement_begin_ns": 47963877983994,
+      "measurement_end_ns": 49065994934378,
+      "events": {
+        "before_measurement": {
+          "start_observed": 1
+        },
+        "during_measurement": {},
+        "after_measurement": {
+          "peer_connection_closed": 3,
+          "stop_observed": 1
+        }
+      },
+      "telemetry": {
+        "samples": 1214,
+        "samples_in_measurement": 1102,
+        "sample_errors": 0,
+        "max_rss_fraction": 0.014586086405197563,
+        "min_mem_available_fraction": 0.8896723995015339,
+        "max_queue_fraction": 0.002685546875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_bytes": 51421519872,
+        "min_disk_free_fraction": 0.6264402880408919
+      }
+    },
+    "virginia3": {
+      "rounds": 250,
+      "view_zero_rounds": 250,
+      "recovery_rounds": 0,
+      "median_ms": 4244.242283,
+      "p95_ms": 5067.654934199999,
+      "view_zero_median_ms": 4244.242283,
+      "view_zero_p95_ms": 5067.654934199999,
+      "vdf_median_ms": 2825.7388075,
+      "payloads_per_second": 232.26738671084817,
+      "measurement_begin_ns": 47963640405536,
+      "measurement_end_ns": 49065818389390,
+      "events": {
+        "before_measurement": {
+          "start_observed": 1
+        },
+        "during_measurement": {},
+        "after_measurement": {
+          "peer_connection_closed": 6,
+          "stop_observed": 1
+        }
+      },
+      "telemetry": {
+        "samples": 1212,
+        "samples_in_measurement": 1102,
+        "sample_errors": 0,
+        "max_rss_fraction": 0.014656284855935585,
+        "min_mem_available_fraction": 0.8886309606194078,
+        "max_queue_fraction": 0.002685546875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_bytes": 51410153472,
+        "min_disk_free_fraction": 0.6263018173984894
+      }
+    },
+    "ireland": {
+      "rounds": 250,
+      "view_zero_rounds": 250,
+      "recovery_rounds": 0,
+      "median_ms": 4309.870841,
+      "p95_ms": 5193.694013249999,
+      "view_zero_median_ms": 4309.870841,
+      "view_zero_p95_ms": 5193.694013249999,
+      "vdf_median_ms": 2827.816063,
+      "payloads_per_second": 232.22395136686416,
+      "measurement_begin_ns": 47948547225755,
+      "measurement_end_ns": 49050931361815,
+      "events": {
+        "before_measurement": {
+          "start_observed": 1
+        },
+        "during_measurement": {},
+        "after_measurement": {
+          "peer_connection_closed": 1,
+          "stop_observed": 1
+        }
+      },
+      "telemetry": {
+        "samples": 1209,
+        "samples_in_measurement": 1103,
+        "sample_errors": 0,
+        "max_rss_fraction": 0.0150073884406523,
+        "min_mem_available_fraction": 0.8917603621353611,
+        "max_queue_fraction": 0.00341796875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_bytes": 51702841344,
+        "min_disk_free_fraction": 0.6298674738648513
+      }
+    },
+    "tokyo": {
+      "rounds": 250,
+      "view_zero_rounds": 250,
+      "recovery_rounds": 0,
+      "median_ms": 4360.0580315,
+      "p95_ms": 4942.3360496,
+      "view_zero_median_ms": 4360.0580315,
+      "view_zero_p95_ms": 4942.3360496,
+      "vdf_median_ms": 2830.2284229999996,
+      "payloads_per_second": 232.32485508697124,
+      "measurement_begin_ns": 47951918803726,
+      "measurement_end_ns": 49053824150462,
+      "events": {
+        "before_measurement": {
+          "start_observed": 1
+        },
+        "during_measurement": {},
+        "after_measurement": {
+          "peer_connection_closed": 1,
+          "stop_observed": 1
+        }
+      },
+      "telemetry": {
+        "samples": 1207,
+        "samples_in_measurement": 1102,
+        "sample_errors": 0,
+        "max_rss_fraction": 0.014799779364471981,
+        "min_mem_available_fraction": 0.8906342864353929,
+        "max_queue_fraction": 0.00341796875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_bytes": 51559755776,
+        "min_disk_free_fraction": 0.6281243405491591
+      }
+    },
+    "sydney": {
+      "rounds": 250,
+      "view_zero_rounds": 250,
+      "recovery_rounds": 0,
+      "median_ms": 4420.611461,
+      "p95_ms": 4825.28205635,
+      "view_zero_median_ms": 4420.611461,
+      "view_zero_p95_ms": 4825.28205635,
+      "vdf_median_ms": 2823.2021355,
+      "payloads_per_second": 232.3725790059378,
+      "measurement_begin_ns": 47968300037061,
+      "measurement_end_ns": 49069979078087,
+      "events": {
+        "before_measurement": {
+          "start_observed": 1
+        },
+        "during_measurement": {},
+        "after_measurement": {
+          "peer_connection_closed": 3,
+          "stop_observed": 1
+        }
+      },
+      "telemetry": {
+        "samples": 1206,
+        "samples_in_measurement": 1102,
+        "sample_errors": 0,
+        "max_rss_fraction": 0.014601838358015746,
+        "min_mem_available_fraction": 0.890126458351991,
+        "max_queue_fraction": 0.003662109375,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_bytes": 52008718336,
+        "min_disk_free_fraction": 0.6335938061757308
+      }
+    },
+    "mumbai": {
+      "rounds": 250,
+      "view_zero_rounds": 250,
+      "recovery_rounds": 0,
+      "median_ms": 4381.975404999999,
+      "p95_ms": 4876.3853622999995,
+      "view_zero_median_ms": 4381.975404999999,
+      "view_zero_p95_ms": 4876.3853622999995,
+      "vdf_median_ms": 2843.1423685,
+      "payloads_per_second": 232.35291572260377,
+      "measurement_begin_ns": 47957171220600,
+      "measurement_end_ns": 49058943493196,
+      "events": {
+        "before_measurement": {
+          "start_observed": 1
+        },
+        "during_measurement": {},
+        "after_measurement": {
+          "stop_observed": 1
+        }
+      },
+      "telemetry": {
+        "samples": 1203,
+        "samples_in_measurement": 1102,
+        "sample_errors": 0,
+        "max_rss_fraction": 0.014959572162037013,
+        "min_mem_available_fraction": 0.8907328913155204,
+        "max_queue_fraction": 0.00341796875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_bytes": 51614887936,
+        "min_disk_free_fraction": 0.6287959855389744
+      }
+    }
+  },
+  "plan_pin": "e47a067e344b544aab50454f68f2260cfd5cc5f9900d5656020eec20c7ec8301",
+  "n": 7,
+  "f": 2,
+  "q": 5,
+  "T": 95000,
+  "batch": 1024,
+  "measured_rounds": 250,
+  "withhold_every": 0,
+  "duration": null,
+  "minimum_host_payloads_per_second": 232.22395136686416,
+  "median_of_host_median_ms": 4309.870841,
+  "between_host_median_spread_ms": 181.77480250000008,
+  "view_zero_between_host_median_spread_ms": 181.77480250000008,
+  "view_zero_conditioning": "each host's own view-zero rounds; all hosts finalize identical records, so the view of each round is the same at every host",
+  "recovery_rounds_total": 0,
+  "common_head": "4e2377d87ea0af5f627ea293d9889a3080f5be3a817a69776e70b2c6182c6dfc",
+  "scope": "descriptive single run; hosts/rounds are not independent deployments; timings, telemetry and event logs are host-reported and not authenticated",
+  "environment": {
+    "kind": "remote_seven_host",
+    "scope": "distinct Linux boot IDs; geographic placement requires AWS inventory evidence",
+    "hosts": [
+      {
+        "region": "virginia1",
+        "ssh_alias": "fw-virginia1",
+        "host": "34.204.191.106",
+        "port": 41000
+      },
+      {
+        "region": "virginia2",
+        "ssh_alias": "fw-virginia2",
+        "host": "100.48.53.4",
+        "port": 41000
+      },
+      {
+        "region": "virginia3",
+        "ssh_alias": "fw-virginia3",
+        "host": "3.214.184.106",
+        "port": 41000
+      },
+      {
+        "region": "ireland",
+        "ssh_alias": "fw-ireland",
+        "host": "18.201.11.232",
+        "port": 41000
+      },
+      {
+        "region": "tokyo",
+        "ssh_alias": "fw-tokyo",
+        "host": "13.112.217.186",
+        "port": 41000
+      },
+      {
+        "region": "sydney",
+        "ssh_alias": "fw-sydney",
+        "host": "32.236.241.83",
+        "port": 41000
+      },
+      {
+        "region": "mumbai",
+        "ssh_alias": "fw-mumbai",
+        "host": "65.2.5.19",
+        "port": 41000
+      }
+    ]
+  }
+}

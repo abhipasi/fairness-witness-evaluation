@@ -1,0 +1,16 @@
+low
+  virginia1 {'body': 11.1, 'vdf': 30.3, 'ready': 15.5, 'consensus': 908.7}
+  virginia2 {'body': 11.0, 'vdf': 30.2, 'ready': 15.4, 'consensus': 910.0}
+  virginia3 {'body': 11.1, 'vdf': 29.9, 'ready': 15.1, 'consensus': 909.5}
+  ireland   {'body': 10.8, 'vdf': 28.1, 'ready': 14.4, 'consensus': 917.0}
+  tokyo     {'body': 10.5, 'vdf': 27.7, 'ready': 14.3, 'consensus': 917.7}
+  sydney    {'body': 10.6, 'vdf': 28.2, 'ready': 14.4, 'consensus': 900.0}
+  mumbai    {'body': 10.6, 'vdf': 28.0, 'ready': 14.5, 'consensus': 909.2}
+paced
+  virginia1 {'body': 10.9, 'vdf': 2824.9, 'ready': 14.1, 'consensus': 1389.3}
+  virginia2 {'body': 10.8, 'vdf': 2824.7, 'ready': 14.1, 'consensus': 1389.5}
+  virginia3 {'body': 11.0, 'vdf': 2825.7, 'ready': 14.2, 'consensus': 1387.9}
+  ireland   {'body': 10.6, 'vdf': 2826.6, 'ready': 13.9, 'consensus': 1442.5}
+  tokyo     {'body': 10.5, 'vdf': 2827.9, 'ready': 14.1, 'consensus': 1471.3}
+  sydney    {'body': 10.5, 'vdf': 2824.9, 'ready': 13.9, 'consensus': 1532.5}
+  mumbai    {'body': 10.5, 'vdf': 2832.4, 'ready': 14.1, 'consensus': 1505.6}

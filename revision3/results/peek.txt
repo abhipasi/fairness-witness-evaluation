@@ -1,0 +1,7 @@
+b00_low    measured=250 median_round=0.957s p95=1.296s recovery_rounds=0
+b00_paced  measured=250 median_round=4.237s p95=4.935s recovery_rounds=0
+b01_low    measured=250 median_round=0.965s p95=1.425s recovery_rounds=0
+b01_paced  measured=250 median_round=4.232s p95=4.972s recovery_rounds=0
+b02_low    measured=250 median_round=0.936s p95=1.358s recovery_rounds=0
+b02_paced  measured=250 median_round=4.242s p95=4.844s recovery_rounds=0
+b03_low    measured=250 median_round=0.949s p95=1.367s recovery_rounds=0

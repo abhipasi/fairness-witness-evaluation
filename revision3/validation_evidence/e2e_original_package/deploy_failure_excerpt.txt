@@ -1,0 +1,3 @@
+    from sympy import isprime
+ModuleNotFoundError: No module named 'sympy'
+    from sympy import isprime

@@ -1,0 +1,13 @@
+{
+  "state": "failed",
+  "attempt": 1,
+  "remote_run": "d_w1024_r01",
+  "limit_seconds": 3600,
+  "started_utc": "2026-11-22T09:03:12+00:00",
+  "updated_utc": "2026-11-22T09:03:51+00:00",
+  "error": "remote worker failed on sydney (worker failed, supervisor failed: worker exited 1)",
+  "cleanup_errors": [],
+  "failed_evidence": "failed_remote_archives_attempt1",
+  "failed_evidence_hosts_copied": 7,
+  "failed_evidence_missing": []
+}

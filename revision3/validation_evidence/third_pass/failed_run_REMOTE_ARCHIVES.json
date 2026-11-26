@@ -1,0 +1,13 @@
+{
+  "remote_run": "d_w1024_r01",
+  "accepted": false,
+  "hosts": {
+    "virginia1": "copied",
+    "virginia2": "copied",
+    "virginia3": "copied",
+    "ireland": "copied",
+    "tokyo": "copied",
+    "sydney": "copied",
+    "mumbai": "copied"
+  }
+}

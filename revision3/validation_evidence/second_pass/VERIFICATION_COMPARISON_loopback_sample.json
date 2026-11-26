@@ -1,0 +1,1171 @@
+{
+  "source": {
+    "host_dir": "/home/claude/fw/scratch/net95000/hosts/tokyo",
+    "anchor_pin": "6f0ae7468049b972b8c174ba8e48902f26b041f3e21c4e6a4ef8d533857cefcc",
+    "records_available": 5
+  },
+  "trust_model": {
+    "full_replay": "Trusts only the externally obtained genesis anchor pin (SHA-256 of the anchor: full stake snapshot, genesis parameters, VDF parameter hash). Checks every record: chain linkage, VDF output and proof, stake-interval leader, proposal, and the finality certificate signatures against the snapshot.",
+    "checkpoint": "Trusts the genesis anchor pin AND a checkpoint pin that the caller obtained independently (it is never taken from the bundle being checked). The checkpoint holds the anchor pin, height p, the next VDF input, the VDF descriptor and the digest of record p-1. Records 0..p-1 are not checked by the verifier: their VDF proofs, leader derivations and certificates are trusted. Records p..L-1 receive the same checks as full replay. The caller must also keep its own minimum height to refuse rollback.",
+    "checkpoint_creation": "Producing a checkpoint requires verifying its whole prefix (records 0..p-1) exactly as full replay does, so its cost is reported separately and is not free; whoever publishes the pin must be trusted to have done this.",
+    "incremental_warm": "Trusts an in-memory state that was verified earlier by this process; no restart, no disk reload, no initial synchronisation in the timing.",
+    "not_measured": "Distributing or authenticating the checkpoint pin, network transfer, persistence and fsync, process start-up."
+  },
+  "lengths": [
+    {
+      "length": 3,
+      "bundle_bytes": 1593635,
+      "bundle_sha256": "d63ea89c1b20a89acc3131b0e16972f52772c87dd0a5d4602cf85641dd4d051c",
+      "paths": [
+        {
+          "path": "full_replay",
+          "encoded_bytes": 1593635,
+          "samples": 3,
+          "uninstrumented_ms": [
+            45.364696,
+            42.71298,
+            43.278141
+          ],
+          "median_ms": 43.278141,
+          "instrumented_median_ms": 46.58931,
+          "exclusive_median_ms": {
+            "hex_serialization": 1.346144,
+            "json_serialization": 10.655769,
+            "other": 6.098608,
+            "signature_verification": 5.143377,
+            "vdf_verification": 23.256767
+          },
+          "profiled": [
+            {
+              "total_ms": 46.58931,
+              "exclusive_ms": {
+                "json_serialization": 10.655769,
+                "hex_serialization": 1.346144,
+                "vdf_verification": 23.28633,
+                "signature_verification": 5.162788,
+                "other": 6.138279
+              },
+              "calls": {
+                "json_serialization": 56,
+                "hex_serialization": 171,
+                "vdf_verification": 3,
+                "signature_verification": 36
+              }
+            },
+            {
+              "total_ms": 46.341609,
+              "exclusive_ms": {
+                "json_serialization": 10.617445,
+                "hex_serialization": 1.299328,
+                "vdf_verification": 23.223244,
+                "signature_verification": 5.143377,
+                "other": 6.058215
+              },
+              "calls": {
+                "json_serialization": 56,
+                "hex_serialization": 171,
+                "vdf_verification": 3,
+                "signature_verification": 36
+              }
+            },
+            {
+              "total_ms": 46.994508,
+              "exclusive_ms": {
+                "json_serialization": 11.09748,
+                "hex_serialization": 1.425903,
+                "vdf_verification": 23.256767,
+                "signature_verification": 5.11575,
+                "other": 6.098608
+              },
+              "calls": {
+                "json_serialization": 56,
+                "hex_serialization": 171,
+                "vdf_verification": 3,
+                "signature_verification": 36
+              }
+            }
+          ]
+        },
+        {
+          "path": "checkpoint_create",
+          "position": 1,
+          "records_verified": 1,
+          "checkpoint_bytes": 346,
+          "samples": 3,
+          "uninstrumented_ms": [
+            12.479186,
+            12.484824,
+            12.476
+          ],
+          "median_ms": 12.479186,
+          "instrumented_median_ms": 13.922057,
+          "exclusive_median_ms": {
+            "hex_serialization": 0.445789,
+            "json_serialization": 2.333488,
+            "other": 2.178611,
+            "signature_verification": 1.71158,
+            "vdf_verification": 7.20087
+          },
+          "profiled": [
+            {
+              "total_ms": 13.926418,
+              "exclusive_ms": {
+                "hex_serialization": 0.491036,
+                "json_serialization": 2.344321,
+                "vdf_verification": 7.20087,
+                "signature_verification": 1.71158,
+                "other": 2.178611
+              },
+              "calls": {
+                "hex_serialization": 77,
+                "json_serialization": 21,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            },
+            {
+              "total_ms": 13.922057,
+              "exclusive_ms": {
+                "hex_serialization": 0.445789,
+                "json_serialization": 2.319255,
+                "vdf_verification": 7.178571,
+                "signature_verification": 1.713866,
+                "other": 2.264576
+              },
+              "calls": {
+                "hex_serialization": 77,
+                "json_serialization": 21,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            },
+            {
+              "total_ms": 13.812871,
+              "exclusive_ms": {
+                "hex_serialization": 0.436991,
+                "json_serialization": 2.333488,
+                "vdf_verification": 7.263343,
+                "signature_verification": 1.673023,
+                "other": 2.106026
+              },
+              "calls": {
+                "hex_serialization": 77,
+                "json_serialization": 21,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            }
+          ]
+        },
+        {
+          "path": "checkpoint_verify",
+          "position": 1,
+          "records_verified": 2,
+          "records_trusted": 1,
+          "encoded_bytes": 1063132,
+          "samples": 3,
+          "uninstrumented_ms": [
+            29.087099,
+            28.765552,
+            28.824084
+          ],
+          "median_ms": 28.824084,
+          "instrumented_median_ms": 31.59844,
+          "exclusive_median_ms": {
+            "hex_serialization": 0.950944,
+            "json_serialization": 6.279506,
+            "other": 5.040864,
+            "signature_verification": 3.416449,
+            "vdf_verification": 16.00399
+          },
+          "profiled": [
+            {
+              "total_ms": 31.401502,
+              "exclusive_ms": {
+                "hex_serialization": 0.907556,
+                "json_serialization": 6.112248,
+                "vdf_verification": 15.924385,
+                "signature_verification": 3.416449,
+                "other": 5.040864
+              },
+              "calls": {
+                "hex_serialization": 131,
+                "json_serialization": 39,
+                "vdf_verification": 2,
+                "signature_verification": 24
+              }
+            },
+            {
+              "total_ms": 31.59844,
+              "exclusive_ms": {
+                "hex_serialization": 0.950944,
+                "json_serialization": 6.279506,
+                "vdf_verification": 16.00399,
+                "signature_verification": 3.364855,
+                "other": 4.999145
+              },
+              "calls": {
+                "hex_serialization": 131,
+                "json_serialization": 39,
+                "vdf_verification": 2,
+                "signature_verification": 24
+              }
+            },
+            {
+              "total_ms": 34.639003,
+              "exclusive_ms": {
+                "hex_serialization": 1.007767,
+                "json_serialization": 6.788178,
+                "vdf_verification": 16.63799,
+                "signature_verification": 3.98477,
+                "other": 6.220298
+              },
+              "calls": {
+                "hex_serialization": 131,
+                "json_serialization": 39,
+                "vdf_verification": 2,
+                "signature_verification": 24
+              }
+            }
+          ]
+        },
+        {
+          "path": "checkpoint_create",
+          "position": 2,
+          "records_verified": 2,
+          "checkpoint_bytes": 346,
+          "samples": 3,
+          "uninstrumented_ms": [
+            36.560886,
+            29.495943,
+            27.892005
+          ],
+          "median_ms": 29.495943,
+          "instrumented_median_ms": 35.774325,
+          "exclusive_median_ms": {
+            "hex_serialization": 1.008542,
+            "json_serialization": 5.569888,
+            "other": 5.918147,
+            "signature_verification": 3.917156,
+            "vdf_verification": 17.482998
+          },
+          "profiled": [
+            {
+              "total_ms": 41.734027,
+              "exclusive_ms": {
+                "hex_serialization": 1.156526,
+                "json_serialization": 7.189955,
+                "vdf_verification": 22.158753,
+                "signature_verification": 5.310646,
+                "other": 5.918147
+              },
+              "calls": {
+                "hex_serialization": 124,
+                "json_serialization": 38,
+                "vdf_verification": 2,
+                "signature_verification": 24
+              }
+            },
+            {
+              "total_ms": 30.508104,
+              "exclusive_ms": {
+                "hex_serialization": 0.982096,
+                "json_serialization": 5.053848,
+                "vdf_verification": 16.441793,
+                "signature_verification": 3.666905,
+                "other": 4.363462
+              },
+              "calls": {
+                "hex_serialization": 124,
+                "json_serialization": 38,
+                "vdf_verification": 2,
+                "signature_verification": 24
+              }
+            },
+            {
+              "total_ms": 35.774325,
+              "exclusive_ms": {
+                "hex_serialization": 1.008542,
+                "json_serialization": 5.569888,
+                "vdf_verification": 17.482998,
+                "signature_verification": 3.917156,
+                "other": 7.795741
+              },
+              "calls": {
+                "hex_serialization": 124,
+                "json_serialization": 38,
+                "vdf_verification": 2,
+                "signature_verification": 24
+              }
+            }
+          ]
+        },
+        {
+          "path": "checkpoint_verify",
+          "position": 2,
+          "records_verified": 1,
+          "records_trusted": 2,
+          "encoded_bytes": 532296,
+          "samples": 3,
+          "uninstrumented_ms": [
+            16.578021,
+            16.153722,
+            15.787017
+          ],
+          "median_ms": 16.153722,
+          "instrumented_median_ms": 18.19703,
+          "exclusive_median_ms": {
+            "hex_serialization": 0.525028,
+            "json_serialization": 3.649574,
+            "other": 3.194394,
+            "signature_verification": 1.927248,
+            "vdf_verification": 8.848381
+          },
+          "profiled": [
+            {
+              "total_ms": 18.287744,
+              "exclusive_ms": {
+                "hex_serialization": 0.558715,
+                "json_serialization": 3.65047,
+                "vdf_verification": 8.650739,
+                "signature_verification": 2.050189,
+                "other": 3.377631
+              },
+              "calls": {
+                "hex_serialization": 84,
+                "json_serialization": 22,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            },
+            {
+              "total_ms": 18.19703,
+              "exclusive_ms": {
+                "hex_serialization": 0.525028,
+                "json_serialization": 3.649574,
+                "vdf_verification": 9.097071,
+                "signature_verification": 1.927248,
+                "other": 2.998109
+              },
+              "calls": {
+                "hex_serialization": 84,
+                "json_serialization": 22,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            },
+            {
+              "total_ms": 17.927293,
+              "exclusive_ms": {
+                "hex_serialization": 0.484879,
+                "json_serialization": 3.476417,
+                "vdf_verification": 8.848381,
+                "signature_verification": 1.923222,
+                "other": 3.194394
+              },
+              "calls": {
+                "hex_serialization": 84,
+                "json_serialization": 22,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            }
+          ]
+        },
+        {
+          "path": "incremental_warm",
+          "records_verified": 1,
+          "encoded_bytes": 530837,
+          "samples": 3,
+          "uninstrumented_ms": [
+            16.354755,
+            16.920283,
+            17.873039
+          ],
+          "median_ms": 16.920283,
+          "instrumented_median_ms": 19.877691,
+          "exclusive_median_ms": {
+            "hex_serialization": 0.596828,
+            "json_serialization": 3.802741,
+            "other": 3.127154,
+            "signature_verification": 2.073338,
+            "vdf_verification": 10.108566
+          },
+          "profiled": [
+            {
+              "total_ms": 19.06927,
+              "exclusive_ms": {
+                "json_serialization": 3.621911,
+                "hex_serialization": 0.529003,
+                "vdf_verification": 10.108566,
+                "signature_verification": 1.941337,
+                "other": 2.868453
+              },
+              "calls": {
+                "json_serialization": 18,
+                "hex_serialization": 49,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            },
+            {
+              "total_ms": 19.877691,
+              "exclusive_ms": {
+                "json_serialization": 3.875299,
+                "hex_serialization": 0.600725,
+                "vdf_verification": 9.975921,
+                "signature_verification": 2.141728,
+                "other": 3.284018
+              },
+              "calls": {
+                "json_serialization": 18,
+                "hex_serialization": 49,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            },
+            {
+              "total_ms": 20.187748,
+              "exclusive_ms": {
+                "json_serialization": 3.802741,
+                "hex_serialization": 0.596828,
+                "vdf_verification": 10.587687,
+                "signature_verification": 2.073338,
+                "other": 3.127154
+              },
+              "calls": {
+                "json_serialization": 18,
+                "hex_serialization": 49,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "length": 5,
+      "bundle_bytes": 2655307,
+      "bundle_sha256": "b99905b5aaa4f43b21e005a8454ce5272bffe0879b21bf08c8d36a8cb9cc55ff",
+      "paths": [
+        {
+          "path": "full_replay",
+          "encoded_bytes": 2655307,
+          "samples": 3,
+          "uninstrumented_ms": [
+            106.543601,
+            112.415847,
+            97.774542
+          ],
+          "median_ms": 106.543601,
+          "instrumented_median_ms": 108.105917,
+          "exclusive_median_ms": {
+            "hex_serialization": 3.476812,
+            "json_serialization": 24.890938,
+            "other": 14.629361,
+            "signature_verification": 11.378666,
+            "vdf_verification": 54.538462
+          },
+          "profiled": [
+            {
+              "total_ms": 126.681721,
+              "exclusive_ms": {
+                "json_serialization": 30.714717,
+                "hex_serialization": 4.026829,
+                "vdf_verification": 61.863681,
+                "signature_verification": 12.827516,
+                "other": 17.248978
+              },
+              "calls": {
+                "json_serialization": 90,
+                "hex_serialization": 265,
+                "vdf_verification": 5,
+                "signature_verification": 60
+              }
+            },
+            {
+              "total_ms": 108.105917,
+              "exclusive_ms": {
+                "json_serialization": 24.243707,
+                "hex_serialization": 3.476812,
+                "vdf_verification": 54.538462,
+                "signature_verification": 11.217575,
+                "other": 14.629361
+              },
+              "calls": {
+                "json_serialization": 90,
+                "hex_serialization": 265,
+                "vdf_verification": 5,
+                "signature_verification": 60
+              }
+            },
+            {
+              "total_ms": 107.797816,
+              "exclusive_ms": {
+                "json_serialization": 24.890938,
+                "hex_serialization": 3.182956,
+                "vdf_verification": 54.333518,
+                "signature_verification": 11.378666,
+                "other": 14.011738
+              },
+              "calls": {
+                "json_serialization": 90,
+                "hex_serialization": 265,
+                "vdf_verification": 5,
+                "signature_verification": 60
+              }
+            }
+          ]
+        },
+        {
+          "path": "checkpoint_create",
+          "position": 1,
+          "records_verified": 1,
+          "checkpoint_bytes": 346,
+          "samples": 3,
+          "uninstrumented_ms": [
+            16.406698,
+            16.160583,
+            19.147607
+          ],
+          "median_ms": 16.406698,
+          "instrumented_median_ms": 19.721307,
+          "exclusive_median_ms": {
+            "hex_serialization": 0.609769,
+            "json_serialization": 3.643947,
+            "other": 3.165358,
+            "signature_verification": 2.387203,
+            "vdf_verification": 9.218825
+          },
+          "profiled": [
+            {
+              "total_ms": 18.097703,
+              "exclusive_ms": {
+                "hex_serialization": 0.605912,
+                "json_serialization": 3.111822,
+                "vdf_verification": 9.218825,
+                "signature_verification": 2.370108,
+                "other": 2.791036
+              },
+              "calls": {
+                "hex_serialization": 77,
+                "json_serialization": 21,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            },
+            {
+              "total_ms": 19.721307,
+              "exclusive_ms": {
+                "hex_serialization": 0.668528,
+                "json_serialization": 3.643947,
+                "vdf_verification": 9.856271,
+                "signature_verification": 2.387203,
+                "other": 3.165358
+              },
+              "calls": {
+                "hex_serialization": 77,
+                "json_serialization": 21,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            },
+            {
+              "total_ms": 21.012576,
+              "exclusive_ms": {
+                "hex_serialization": 0.609769,
+                "json_serialization": 3.803558,
+                "vdf_verification": 9.187423,
+                "signature_verification": 3.408686,
+                "other": 4.00314
+              },
+              "calls": {
+                "hex_serialization": 77,
+                "json_serialization": 21,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            }
+          ]
+        },
+        {
+          "path": "checkpoint_verify",
+          "position": 1,
+          "records_verified": 4,
+          "records_trusted": 1,
+          "encoded_bytes": 2124804,
+          "samples": 3,
+          "uninstrumented_ms": [
+            80.821168,
+            78.004778,
+            73.554764
+          ],
+          "median_ms": 78.004778,
+          "instrumented_median_ms": 82.442157,
+          "exclusive_median_ms": {
+            "hex_serialization": 2.470043,
+            "json_serialization": 16.024468,
+            "other": 12.962833,
+            "signature_verification": 8.712652,
+            "vdf_verification": 42.272161
+          },
+          "profiled": [
+            {
+              "total_ms": 98.970065,
+              "exclusive_ms": {
+                "hex_serialization": 2.838307,
+                "json_serialization": 19.746608,
+                "vdf_verification": 49.680498,
+                "signature_verification": 10.675448,
+                "other": 16.029204
+              },
+              "calls": {
+                "hex_serialization": 225,
+                "json_serialization": 73,
+                "vdf_verification": 4,
+                "signature_verification": 48
+              }
+            },
+            {
+              "total_ms": 82.442157,
+              "exclusive_ms": {
+                "hex_serialization": 2.470043,
+                "json_serialization": 16.024468,
+                "vdf_verification": 42.272161,
+                "signature_verification": 8.712652,
+                "other": 12.962833
+              },
+              "calls": {
+                "hex_serialization": 225,
+                "json_serialization": 73,
+                "vdf_verification": 4,
+                "signature_verification": 48
+              }
+            },
+            {
+              "total_ms": 81.262964,
+              "exclusive_ms": {
+                "hex_serialization": 2.245815,
+                "json_serialization": 15.520063,
+                "vdf_verification": 41.96043,
+                "signature_verification": 8.676426,
+                "other": 12.86023
+              },
+              "calls": {
+                "hex_serialization": 225,
+                "json_serialization": 73,
+                "vdf_verification": 4,
+                "signature_verification": 48
+              }
+            }
+          ]
+        },
+        {
+          "path": "checkpoint_create",
+          "position": 2,
+          "records_verified": 2,
+          "checkpoint_bytes": 346,
+          "samples": 3,
+          "uninstrumented_ms": [
+            32.153528,
+            32.730725,
+            29.089406
+          ],
+          "median_ms": 32.153528,
+          "instrumented_median_ms": 36.098068,
+          "exclusive_median_ms": {
+            "hex_serialization": 1.097296,
+            "json_serialization": 5.674778,
+            "other": 5.089738,
+            "signature_verification": 4.229027,
+            "vdf_verification": 19.65723
+          },
+          "profiled": [
+            {
+              "total_ms": 36.098068,
+              "exclusive_ms": {
+                "hex_serialization": 1.097296,
+                "json_serialization": 5.674778,
+                "vdf_verification": 19.919575,
+                "signature_verification": 4.316681,
+                "other": 5.089738
+              },
+              "calls": {
+                "hex_serialization": 124,
+                "json_serialization": 38,
+                "vdf_verification": 2,
+                "signature_verification": 24
+              }
+            },
+            {
+              "total_ms": 36.191805,
+              "exclusive_ms": {
+                "hex_serialization": 1.166907,
+                "json_serialization": 5.812098,
+                "vdf_verification": 19.65723,
+                "signature_verification": 4.229027,
+                "other": 5.326543
+              },
+              "calls": {
+                "hex_serialization": 124,
+                "json_serialization": 38,
+                "vdf_verification": 2,
+                "signature_verification": 24
+              }
+            },
+            {
+              "total_ms": 28.597157,
+              "exclusive_ms": {
+                "hex_serialization": 0.884727,
+                "json_serialization": 4.643411,
+                "vdf_verification": 15.54336,
+                "signature_verification": 3.394109,
+                "other": 4.13155
+              },
+              "calls": {
+                "hex_serialization": 124,
+                "json_serialization": 38,
+                "vdf_verification": 2,
+                "signature_verification": 24
+              }
+            }
+          ]
+        },
+        {
+          "path": "checkpoint_verify",
+          "position": 2,
+          "records_verified": 3,
+          "records_trusted": 2,
+          "encoded_bytes": 1593968,
+          "samples": 3,
+          "uninstrumented_ms": [
+            43.99111,
+            46.353233,
+            60.243361
+          ],
+          "median_ms": 46.353233,
+          "instrumented_median_ms": 70.237886,
+          "exclusive_median_ms": {
+            "hex_serialization": 2.084538,
+            "json_serialization": 14.299357,
+            "other": 11.530891,
+            "signature_verification": 7.464119,
+            "vdf_verification": 34.858981
+          },
+          "profiled": [
+            {
+              "total_ms": 47.176598,
+              "exclusive_ms": {
+                "hex_serialization": 1.338941,
+                "json_serialization": 8.964851,
+                "vdf_verification": 24.363253,
+                "signature_verification": 5.003071,
+                "other": 7.506482
+              },
+              "calls": {
+                "hex_serialization": 178,
+                "json_serialization": 56,
+                "vdf_verification": 3,
+                "signature_verification": 36
+              }
+            },
+            {
+              "total_ms": 72.151684,
+              "exclusive_ms": {
+                "hex_serialization": 2.410769,
+                "json_serialization": 15.332364,
+                "vdf_verification": 34.905317,
+                "signature_verification": 7.841412,
+                "other": 11.661822
+              },
+              "calls": {
+                "hex_serialization": 178,
+                "json_serialization": 56,
+                "vdf_verification": 3,
+                "signature_verification": 36
+              }
+            },
+            {
+              "total_ms": 70.237886,
+              "exclusive_ms": {
+                "hex_serialization": 2.084538,
+                "json_serialization": 14.299357,
+                "vdf_verification": 34.858981,
+                "signature_verification": 7.464119,
+                "other": 11.530891
+              },
+              "calls": {
+                "hex_serialization": 178,
+                "json_serialization": 56,
+                "vdf_verification": 3,
+                "signature_verification": 36
+              }
+            }
+          ]
+        },
+        {
+          "path": "checkpoint_create",
+          "position": 3,
+          "records_verified": 3,
+          "checkpoint_bytes": 346,
+          "samples": 3,
+          "uninstrumented_ms": [
+            52.529023,
+            54.66031,
+            52.452133
+          ],
+          "median_ms": 52.529023,
+          "instrumented_median_ms": 60.560286,
+          "exclusive_median_ms": {
+            "hex_serialization": 2.191016,
+            "json_serialization": 10.183214,
+            "other": 9.204044,
+            "signature_verification": 7.138223,
+            "vdf_verification": 31.667481
+          },
+          "profiled": [
+            {
+              "total_ms": 60.560286,
+              "exclusive_ms": {
+                "hex_serialization": 2.191016,
+                "json_serialization": 10.524942,
+                "vdf_verification": 31.667481,
+                "signature_verification": 7.138223,
+                "other": 9.038624
+              },
+              "calls": {
+                "hex_serialization": 171,
+                "json_serialization": 55,
+                "vdf_verification": 3,
+                "signature_verification": 36
+              }
+            },
+            {
+              "total_ms": 60.824255,
+              "exclusive_ms": {
+                "hex_serialization": 2.291598,
+                "json_serialization": 10.183214,
+                "vdf_verification": 31.705396,
+                "signature_verification": 7.260108,
+                "other": 9.383939
+              },
+              "calls": {
+                "hex_serialization": 171,
+                "json_serialization": 55,
+                "vdf_verification": 3,
+                "signature_verification": 36
+              }
+            },
+            {
+              "total_ms": 59.06335,
+              "exclusive_ms": {
+                "hex_serialization": 2.067339,
+                "json_serialization": 10.16055,
+                "vdf_verification": 30.667455,
+                "signature_verification": 6.963962,
+                "other": 9.204044
+              },
+              "calls": {
+                "hex_serialization": 171,
+                "json_serialization": 55,
+                "vdf_verification": 3,
+                "signature_verification": 36
+              }
+            }
+          ]
+        },
+        {
+          "path": "checkpoint_verify",
+          "position": 3,
+          "records_verified": 2,
+          "records_trusted": 3,
+          "encoded_bytes": 1063132,
+          "samples": 3,
+          "uninstrumented_ms": [
+            41.957026,
+            32.95208,
+            32.602745
+          ],
+          "median_ms": 32.95208,
+          "instrumented_median_ms": 35.745737,
+          "exclusive_median_ms": {
+            "hex_serialization": 0.975036,
+            "json_serialization": 6.532858,
+            "other": 5.542607,
+            "signature_verification": 3.743602,
+            "vdf_verification": 18.931105
+          },
+          "profiled": [
+            {
+              "total_ms": 36.589767,
+              "exclusive_ms": {
+                "hex_serialization": 1.024245,
+                "json_serialization": 6.532858,
+                "vdf_verification": 19.181544,
+                "signature_verification": 3.894446,
+                "other": 5.956674
+              },
+              "calls": {
+                "hex_serialization": 131,
+                "json_serialization": 39,
+                "vdf_verification": 2,
+                "signature_verification": 24
+              }
+            },
+            {
+              "total_ms": 35.745737,
+              "exclusive_ms": {
+                "hex_serialization": 0.962565,
+                "json_serialization": 6.565858,
+                "vdf_verification": 18.931105,
+                "signature_verification": 3.743602,
+                "other": 5.542607
+              },
+              "calls": {
+                "hex_serialization": 131,
+                "json_serialization": 39,
+                "vdf_verification": 2,
+                "signature_verification": 24
+              }
+            },
+            {
+              "total_ms": 34.605299,
+              "exclusive_ms": {
+                "hex_serialization": 0.975036,
+                "json_serialization": 6.317356,
+                "vdf_verification": 18.290453,
+                "signature_verification": 3.497647,
+                "other": 5.524807
+              },
+              "calls": {
+                "hex_serialization": 131,
+                "json_serialization": 39,
+                "vdf_verification": 2,
+                "signature_verification": 24
+              }
+            }
+          ]
+        },
+        {
+          "path": "checkpoint_create",
+          "position": 4,
+          "records_verified": 4,
+          "checkpoint_bytes": 346,
+          "samples": 3,
+          "uninstrumented_ms": [
+            53.319663,
+            53.945777,
+            56.970876
+          ],
+          "median_ms": 53.945777,
+          "instrumented_median_ms": 62.062743,
+          "exclusive_median_ms": {
+            "hex_serialization": 2.044591,
+            "json_serialization": 9.956208,
+            "other": 8.090099,
+            "signature_verification": 7.150492,
+            "vdf_verification": 34.821353
+          },
+          "profiled": [
+            {
+              "total_ms": 58.457636,
+              "exclusive_ms": {
+                "hex_serialization": 1.926772,
+                "json_serialization": 9.122581,
+                "vdf_verification": 32.741503,
+                "signature_verification": 6.77869,
+                "other": 7.88809
+              },
+              "calls": {
+                "hex_serialization": 218,
+                "json_serialization": 72,
+                "vdf_verification": 4,
+                "signature_verification": 48
+              }
+            },
+            {
+              "total_ms": 62.062743,
+              "exclusive_ms": {
+                "hex_serialization": 2.044591,
+                "json_serialization": 9.956208,
+                "vdf_verification": 34.821353,
+                "signature_verification": 7.150492,
+                "other": 8.090099
+              },
+              "calls": {
+                "hex_serialization": 218,
+                "json_serialization": 72,
+                "vdf_verification": 4,
+                "signature_verification": 48
+              }
+            },
+            {
+              "total_ms": 77.133301,
+              "exclusive_ms": {
+                "hex_serialization": 3.104708,
+                "json_serialization": 12.853875,
+                "vdf_verification": 42.223119,
+                "signature_verification": 8.905325,
+                "other": 10.046274
+              },
+              "calls": {
+                "hex_serialization": 218,
+                "json_serialization": 72,
+                "vdf_verification": 4,
+                "signature_verification": 48
+              }
+            }
+          ]
+        },
+        {
+          "path": "checkpoint_verify",
+          "position": 4,
+          "records_verified": 1,
+          "records_trusted": 4,
+          "encoded_bytes": 532296,
+          "samples": 3,
+          "uninstrumented_ms": [
+            17.707277,
+            17.346928,
+            17.225866
+          ],
+          "median_ms": 17.346928,
+          "instrumented_median_ms": 19.167362,
+          "exclusive_median_ms": {
+            "hex_serialization": 0.590221,
+            "json_serialization": 3.83148,
+            "other": 3.332552,
+            "signature_verification": 2.135784,
+            "vdf_verification": 9.23209
+          },
+          "profiled": [
+            {
+              "total_ms": 19.251241,
+              "exclusive_ms": {
+                "hex_serialization": 0.590221,
+                "json_serialization": 3.841632,
+                "vdf_verification": 9.23209,
+                "signature_verification": 2.126955,
+                "other": 3.460343
+              },
+              "calls": {
+                "hex_serialization": 84,
+                "json_serialization": 22,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            },
+            {
+              "total_ms": 19.167362,
+              "exclusive_ms": {
+                "hex_serialization": 0.572857,
+                "json_serialization": 3.83148,
+                "vdf_verification": 9.294689,
+                "signature_verification": 2.135784,
+                "other": 3.332552
+              },
+              "calls": {
+                "hex_serialization": 84,
+                "json_serialization": 22,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            },
+            {
+              "total_ms": 19.085267,
+              "exclusive_ms": {
+                "hex_serialization": 0.603783,
+                "json_serialization": 3.726107,
+                "vdf_verification": 9.21533,
+                "signature_verification": 2.228896,
+                "other": 3.311151
+              },
+              "calls": {
+                "hex_serialization": 84,
+                "json_serialization": 22,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            }
+          ]
+        },
+        {
+          "path": "incremental_warm",
+          "records_verified": 1,
+          "encoded_bytes": 530837,
+          "samples": 3,
+          "uninstrumented_ms": [
+            17.06305,
+            17.246484,
+            17.003259
+          ],
+          "median_ms": 17.06305,
+          "instrumented_median_ms": 18.520376,
+          "exclusive_median_ms": {
+            "hex_serialization": 0.555672,
+            "json_serialization": 3.735777,
+            "other": 3.082243,
+            "signature_verification": 2.095979,
+            "vdf_verification": 9.068281
+          },
+          "profiled": [
+            {
+              "total_ms": 19.081804,
+              "exclusive_ms": {
+                "json_serialization": 4.015667,
+                "hex_serialization": 0.555672,
+                "vdf_verification": 9.167692,
+                "signature_verification": 2.214318,
+                "other": 3.128455
+              },
+              "calls": {
+                "json_serialization": 18,
+                "hex_serialization": 49,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            },
+            {
+              "total_ms": 18.520376,
+              "exclusive_ms": {
+                "json_serialization": 3.735777,
+                "hex_serialization": 0.574813,
+                "vdf_verification": 9.036304,
+                "signature_verification": 2.091239,
+                "other": 3.082243
+              },
+              "calls": {
+                "json_serialization": 18,
+                "hex_serialization": 49,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            },
+            {
+              "total_ms": 18.367623,
+              "exclusive_ms": {
+                "json_serialization": 3.632843,
+                "hex_serialization": 0.512154,
+                "vdf_verification": 9.068281,
+                "signature_verification": 2.095979,
+                "other": 3.058366
+              },
+              "calls": {
+                "json_serialization": 18,
+                "hex_serialization": 49,
+                "vdf_verification": 1,
+                "signature_verification": 12
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "local technical repetitions on one machine; not WAN or independent deployments",
+  "environment": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39"
+  }
+}

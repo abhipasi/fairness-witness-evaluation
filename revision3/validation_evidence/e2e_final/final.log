@@ -1,0 +1,29 @@
++ H=/home/claude/fw/e2e
++ P=/home/claude/fw/venv312/bin/python
++ cd /home/claude/fw/new
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_g.json deploy --out /home/claude/fw/e2e/deploy_g
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_g.json preflight --out /home/claude/fw/e2e/preflight_g.json --min-free-gib 1
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_g.json reach --out /home/claude/fw/e2e/reach_g.json --seconds 30
+All 42 directed peer connections succeeded.
+++ python3 -c 'import hashlib;print(hashlib.sha256(b'\''e2e-final'\'').hexdigest())'
++ SEED=aff6edb14fe4b837abaebdd9ff9765f778e861f2d4b8f7d0a9cf580cd5e923b6
++ rm -rf /home/claude/fw/e2e/final_dur /home/claude/fw/e2e/final_pair
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_g.json prepare-duration --campaign /home/claude/fw/e2e/final_dur --seed-hex aff6edb14fe4b837abaebdd9ff9765f778e861f2d4b8f7d0a9cf580cd5e923b6 --repetitions 1 --warmup-seconds 20 --window-seconds 60 --stop-margin-rounds 10 --tail-limit-seconds 600
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_g.json run --campaign /home/claude/fw/e2e/final_dur --limit-seconds 3600 --min-free-gib 1 --skip-reach --duration-min-free-fraction 0
+Validated d_w1024_r01
+
+real	4m22.867s
+user	0m31.376s
+sys	0m1.313s
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_g.json prepare --campaign /home/claude/fw/e2e/final_pair --seed-hex aff6edb14fe4b837abaebdd9ff9765f778e861f2d4b8f7d0a9cf580cd5e923b6 --blocks 2 --batch 64 --warmup 1 --measured 3
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_g.json run --campaign /home/claude/fw/e2e/final_pair --limit-seconds 1800 --min-free-gib 1
+Validated b00_paced
+Validated b00_low
+Validated b01_low
+Validated b01_paced
+
+real	3m16.690s
+user	0m32.948s
+sys	0m1.115s
++ echo FINAL_E2E_OK
+FINAL_E2E_OK

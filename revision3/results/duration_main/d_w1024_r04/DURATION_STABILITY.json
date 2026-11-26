@@ -1,0 +1,223 @@
+{
+  "rules": {
+    "sub_window_seconds": 300,
+    "sub_window_step_seconds": 60,
+    "sub_window_tolerance": 0.1,
+    "bin_seconds": 60,
+    "max_fitted_change": 0.05,
+    "max_rss_fraction": 0.7,
+    "min_mem_available_fraction": 0.2,
+    "max_queue_fraction": 0.8,
+    "max_future_buffer_fraction": 0.8,
+    "min_disk_free_fraction": 0.2,
+    "min_disk_free_bytes": 5368709120,
+    "min_telemetry_coverage": 0.99,
+    "max_telemetry_gap_seconds": 3.0
+  },
+  "rules_sha256": "db39ffc0df8382bc0bcca3433e7273c0b1ae5805d691a86d72e5176606ef9060",
+  "artifact_valid": true,
+  "hosts": {
+    "virginia1": {
+      "sub_windows": {
+        "count": 26,
+        "max_relative_deviation": 0.053763440860215006,
+        "pass": true
+      },
+      "trend": {
+        "bins": 30,
+        "fitted_change": -0.07248196921310415,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.014691402690065443,
+        "min_mem_available_fraction": 0.8902342778024568,
+        "max_queue_fraction": 0.0029296875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.4864349418266119,
+        "min_disk_free_bytes": 39929143296,
+        "capacity_events": 0,
+        "pass": true
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.035640573,
+        "pass": true
+      },
+      "pass": false
+    },
+    "virginia2": {
+      "sub_windows": {
+        "count": 26,
+        "max_relative_deviation": 0.053763440860215006,
+        "pass": true
+      },
+      "trend": {
+        "bins": 30,
+        "fitted_change": -0.07248196921310415,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.014790133872439293,
+        "min_mem_available_fraction": 0.8887157679842909,
+        "max_queue_fraction": 0.003173828125,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.4860878919823203,
+        "min_disk_free_bytes": 39900655616,
+        "capacity_events": 0,
+        "pass": true
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.035983642,
+        "pass": true
+      },
+      "pass": false
+    },
+    "virginia3": {
+      "sub_windows": {
+        "count": 26,
+        "max_relative_deviation": 0.053763440860215006,
+        "pass": true
+      },
+      "trend": {
+        "bins": 30,
+        "fitted_change": -0.07391725573217552,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.014726505572878927,
+        "min_mem_available_fraction": 0.8928513274768577,
+        "max_queue_fraction": 0.003173828125,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.4853216378616959,
+        "min_disk_free_bytes": 39837757440,
+        "capacity_events": 0,
+        "pass": true
+      },
+      "telemetry": {
+        "coverage": 0.8388888888888889,
+        "max_gap_seconds": 1.034015136,
+        "pass": false
+      },
+      "pass": false
+    },
+    "ireland": {
+      "sub_windows": {
+        "count": 26,
+        "max_relative_deviation": 0.053763440860215006,
+        "pass": true
+      },
+      "trend": {
+        "bins": 30,
+        "fitted_change": -0.07391725573217552,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.014603364895340601,
+        "min_mem_available_fraction": 0.8920432803862343,
+        "max_queue_fraction": 0.003173828125,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.48991437224970485,
+        "min_disk_free_bytes": 40214753280,
+        "capacity_events": 0,
+        "pass": true
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.042794446,
+        "pass": true
+      },
+      "pass": false
+    },
+    "tokyo": {
+      "sub_windows": {
+        "count": 26,
+        "max_relative_deviation": 0.053763440860215006,
+        "pass": true
+      },
+      "trend": {
+        "bins": 30,
+        "fitted_change": -0.06961139617496141,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.014547900705870859,
+        "min_mem_available_fraction": 0.8945742792708443,
+        "max_queue_fraction": 0.00341796875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.48812328567731034,
+        "min_disk_free_bytes": 40067731456,
+        "capacity_events": 0,
+        "pass": true
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.027632624,
+        "pass": true
+      },
+      "pass": false
+    },
+    "sydney": {
+      "sub_windows": {
+        "count": 26,
+        "max_relative_deviation": 0.053763440860215006,
+        "pass": true
+      },
+      "trend": {
+        "bins": 30,
+        "fitted_change": -0.06961139617496141,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.01505674648082262,
+        "min_mem_available_fraction": 0.8916280622338737,
+        "max_queue_fraction": 0.00390625,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.4955351825459726,
+        "min_disk_free_bytes": 40676139008,
+        "capacity_events": 0,
+        "pass": true
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.037596193,
+        "pass": true
+      },
+      "pass": false
+    },
+    "mumbai": {
+      "sub_windows": {
+        "count": 26,
+        "max_relative_deviation": 0.053763440860215006,
+        "pass": true
+      },
+      "trend": {
+        "bins": 30,
+        "fitted_change": -0.07248196921310415,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.014768245955944089,
+        "min_mem_available_fraction": 0.8897986495219389,
+        "max_queue_fraction": 0.003662109375,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.4890929793687725,
+        "min_disk_free_bytes": 40147329024,
+        "capacity_events": 0,
+        "pass": true
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.025710294,
+        "pass": true
+      },
+      "pass": false
+    }
+  },
+  "stable": false,
+  "minimum_host_payloads_per_second": 158.72,
+  "withhold_every": 10,
+  "batch": 1024,
+  "T": 95000,
+  "scope": "one fixed-duration run on seven voters; not a five-run stability result"
+}

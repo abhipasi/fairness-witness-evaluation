@@ -1,0 +1,79 @@
+{
+  "planned_repetitions": 5,
+  "first_attempts_validated": 5,
+  "first_attempts_stable": 0,
+  "first_attempts_failed": 0,
+  "first_attempts_not_run": 0,
+  "replacement_attempts": 0,
+  "replacements_stable": 0,
+  "runs": [
+    {
+      "directory": "d_w1024_r01",
+      "profile": "W1024",
+      "repetition": 1,
+      "first_attempt": {
+        "attempt": 1,
+        "state": "validated",
+        "error": null,
+        "stable": false,
+        "minimum_host_payloads_per_second": 158.72
+      },
+      "replacements": []
+    },
+    {
+      "directory": "d_w1024_r02",
+      "profile": "W1024",
+      "repetition": 2,
+      "first_attempt": {
+        "attempt": 1,
+        "state": "validated",
+        "error": null,
+        "stable": false,
+        "minimum_host_payloads_per_second": 159.2888888888889
+      },
+      "replacements": []
+    },
+    {
+      "directory": "d_w1024_r03",
+      "profile": "W1024",
+      "repetition": 3,
+      "first_attempt": {
+        "attempt": 1,
+        "state": "validated",
+        "error": null,
+        "stable": false,
+        "minimum_host_payloads_per_second": 158.72
+      },
+      "replacements": []
+    },
+    {
+      "directory": "d_w1024_r04",
+      "profile": "W1024",
+      "repetition": 4,
+      "first_attempt": {
+        "attempt": 1,
+        "state": "validated",
+        "error": null,
+        "stable": false,
+        "minimum_host_payloads_per_second": 158.72
+      },
+      "replacements": []
+    },
+    {
+      "directory": "d_w1024_r05",
+      "profile": "W1024",
+      "repetition": 5,
+      "first_attempt": {
+        "attempt": 1,
+        "state": "validated",
+        "error": null,
+        "stable": false,
+        "minimum_host_payloads_per_second": 158.72
+      },
+      "replacements": []
+    }
+  ],
+  "rules_sha256": "db39ffc0df8382bc0bcca3433e7273c0b1ae5805d691a86d72e5176606ef9060",
+  "counting_rule": "primary figure = stable first attempts / planned repetitions; failed attempts count as not stable; replacements reported separately, never added to the primary figure",
+  "scope": "new seven-voter fixed-duration runs; not replacements inside the historical n=48 aggregate; reports k of N planned runs meeting the predeclared criteria, not a general reliability guarantee"
+}

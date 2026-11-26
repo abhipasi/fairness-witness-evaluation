@@ -1,0 +1,20 @@
+pass True
+note: d_w1024_r01: stability (not a pilot criterion) = False
+b00_paced    T= 95000 rounds= 12 round_s=4.435 wall=144s unexpected=0 withheld=0
+b00_low      T=  1000 rounds= 12 round_s=1.240 wall=109s unexpected=0 withheld=0
+b01_low      T=  1000 rounds= 12 round_s=1.050 wall=111s unexpected=0 withheld=0
+b01_paced    T= 95000 rounds= 12 round_s=4.390 wall=153s unexpected=0 withheld=0
+d_w1024_r01  T= 95000 rounds=100 round_s=6.428 wall=885s unexpected=0 withheld=10
+pilot/b00_low peer_connection_closed by phase: {'after_measurement': 19}
+pilot/b00_paced peer_connection_closed by phase: {'after_measurement': 18}
+pilot/b01_low peer_connection_closed by phase: {'after_measurement': 19}
+pilot/b01_paced peer_connection_closed by phase: {'after_measurement': 19}
+pilot_dur/d_w1024_r01 peer_connection_closed by phase: {'after_measurement': 16}
+ireland {(9, 'TIMEOUT', 'withheld'): 1, (29, 'TIMEOUT', 'withheld'): 2, (49, 'TIMEOUT', 'withheld'): 1, (59, 'TIMEOUT', 'withheld'): 1, (69, 'TIMEOUT', 'withheld'): 2, (89, 'TIMEOUT', 'withheld'): 2, (99, 'TIMEOUT', 'withheld'): 1}
+mumbai {(9, 'TIMEOUT', 'withheld'): 1, (29, 'TIMEOUT', 'withheld'): 2, (49, 'TIMEOUT', 'withheld'): 1, (59, 'TIMEOUT', 'withheld'): 1, (69, 'TIMEOUT', 'withheld'): 2, (89, 'TIMEOUT', 'withheld'): 2, (99, 'TIMEOUT', 'withheld'): 1}
+sydney {(9, 'TIMEOUT', 'withheld'): 1, (29, 'TIMEOUT', 'withheld'): 2, (49, 'TIMEOUT', 'withheld'): 1, (59, 'TIMEOUT', 'withheld'): 1, (69, 'TIMEOUT', 'withheld'): 2, (89, 'TIMEOUT', 'withheld'): 2, (99, 'TIMEOUT', 'withheld'): 1}
+tokyo {(9, 'TIMEOUT', 'withheld'): 1, (29, 'TIMEOUT', 'withheld'): 2, (49, 'TIMEOUT', 'withheld'): 1, (59, 'TIMEOUT', 'withheld'): 1, (69, 'TIMEOUT', 'withheld'): 2, (89, 'TIMEOUT', 'withheld'): 2, (99, 'TIMEOUT', 'withheld'): 1}
+virginia1 {(9, 'TIMEOUT', 'withheld'): 2, (29, 'TIMEOUT', 'withheld'): 2, (49, 'TIMEOUT', 'withheld'): 2, (59, 'TIMEOUT', 'withheld'): 2, (69, 'TIMEOUT', 'withheld'): 2, (89, 'TIMEOUT', 'withheld'): 2, (99, 'TIMEOUT', 'withheld'): 2}
+virginia2 {(9, 'TIMEOUT', 'withheld'): 1, (29, 'TIMEOUT', 'withheld'): 2, (49, 'TIMEOUT', 'withheld'): 1, (59, 'TIMEOUT', 'withheld'): 1, (69, 'TIMEOUT', 'withheld'): 2, (89, 'TIMEOUT', 'withheld'): 2, (99, 'TIMEOUT', 'withheld'): 1}
+virginia3 {(9, 'TIMEOUT', 'withheld'): 1, (29, 'TIMEOUT', 'withheld'): 2, (49, 'TIMEOUT', 'withheld'): 1, (59, 'TIMEOUT', 'withheld'): 1, (69, 'TIMEOUT', 'withheld'): 2, (89, 'TIMEOUT', 'withheld'): 2, (99, 'TIMEOUT', 'withheld'): 1}
+views: [(9, 1), (19, 1), (29, 1), (39, 1), (49, 1), (59, 1), (69, 1), (79, 1), (89, 1), (99, 1)]

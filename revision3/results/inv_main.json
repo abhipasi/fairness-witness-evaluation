@@ -1,0 +1,47 @@
+{
+ "remote_base": "/home/ubuntu/fw_main",
+ "hosts": [
+  {
+   "region": "virginia1",
+   "ssh_alias": "fw-virginia1",
+   "host": "34.204.191.106",
+   "port": 41000
+  },
+  {
+   "region": "virginia2",
+   "ssh_alias": "fw-virginia2",
+   "host": "100.48.53.4",
+   "port": 41000
+  },
+  {
+   "region": "virginia3",
+   "ssh_alias": "fw-virginia3",
+   "host": "3.214.184.106",
+   "port": 41000
+  },
+  {
+   "region": "ireland",
+   "ssh_alias": "fw-ireland",
+   "host": "18.201.11.232",
+   "port": 41000
+  },
+  {
+   "region": "tokyo",
+   "ssh_alias": "fw-tokyo",
+   "host": "13.112.217.186",
+   "port": 41000
+  },
+  {
+   "region": "sydney",
+   "ssh_alias": "fw-sydney",
+   "host": "32.236.241.83",
+   "port": 41000
+  },
+  {
+   "region": "mumbai",
+   "ssh_alias": "fw-mumbai",
+   "host": "65.2.5.19",
+   "port": 41000
+  }
+ ]
+}

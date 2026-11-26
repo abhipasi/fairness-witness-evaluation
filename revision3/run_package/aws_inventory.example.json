@@ -1,0 +1,12 @@
+{
+  "remote_base": "/home/ubuntu/fw_20261112_a",
+  "hosts": [
+    {"region":"virginia1","ssh_alias":"fw-virginia1","host":"192.0.2.1","port":41000},
+    {"region":"virginia2","ssh_alias":"fw-virginia2","host":"192.0.2.2","port":41000},
+    {"region":"virginia3","ssh_alias":"fw-virginia3","host":"192.0.2.3","port":41000},
+    {"region":"ireland","ssh_alias":"fw-ireland","host":"192.0.2.4","port":41000},
+    {"region":"tokyo","ssh_alias":"fw-tokyo","host":"192.0.2.5","port":41000},
+    {"region":"sydney","ssh_alias":"fw-sydney","host":"192.0.2.6","port":41000},
+    {"region":"mumbai","ssh_alias":"fw-mumbai","host":"192.0.2.7","port":41000}
+  ]
+}

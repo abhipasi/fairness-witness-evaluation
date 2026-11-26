@@ -1,0 +1,223 @@
+{
+  "rules": {
+    "sub_window_seconds": 300,
+    "sub_window_step_seconds": 60,
+    "sub_window_tolerance": 0.1,
+    "bin_seconds": 60,
+    "max_fitted_change": 0.05,
+    "max_rss_fraction": 0.7,
+    "min_mem_available_fraction": 0.2,
+    "max_queue_fraction": 0.8,
+    "max_future_buffer_fraction": 0.8,
+    "min_disk_free_fraction": 0.2,
+    "min_disk_free_bytes": 5368709120,
+    "min_telemetry_coverage": 0.99,
+    "max_telemetry_gap_seconds": 3.0
+  },
+  "rules_sha256": "db39ffc0df8382bc0bcca3433e7273c0b1ae5805d691a86d72e5176606ef9060",
+  "artifact_valid": true,
+  "hosts": {
+    "virginia1": {
+      "sub_windows": {
+        "count": 0,
+        "max_relative_deviation": null,
+        "pass": false
+      },
+      "trend": {
+        "bins": 1,
+        "fitted_change": null,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.011309737951151786,
+        "min_mem_available_fraction": 0.7817968326697203,
+        "max_queue_fraction": 0.00244140625,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.09911869133131701,
+        "min_disk_free_bytes": 26816876544,
+        "capacity_events": 0,
+        "pass": false
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.050239182,
+        "pass": true
+      },
+      "pass": false
+    },
+    "virginia2": {
+      "sub_windows": {
+        "count": 0,
+        "max_relative_deviation": null,
+        "pass": false
+      },
+      "trend": {
+        "bins": 1,
+        "fitted_change": null,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.011549252029662747,
+        "min_mem_available_fraction": 0.7815777649149847,
+        "max_queue_fraction": 0.0029296875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.09911873674937594,
+        "min_disk_free_bytes": 26816888832,
+        "capacity_events": 0,
+        "pass": false
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.051493947,
+        "pass": true
+      },
+      "pass": false
+    },
+    "virginia3": {
+      "sub_windows": {
+        "count": 0,
+        "max_relative_deviation": null,
+        "pass": false
+      },
+      "trend": {
+        "bins": 1,
+        "fitted_change": null,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.01147379535858714,
+        "min_mem_available_fraction": 0.7815777649149847,
+        "max_queue_fraction": 0.004638671875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.09911878216743486,
+        "min_disk_free_bytes": 26816901120,
+        "capacity_events": 0,
+        "pass": false
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.034480561,
+        "pass": true
+      },
+      "pass": false
+    },
+    "ireland": {
+      "sub_windows": {
+        "count": 0,
+        "max_relative_deviation": null,
+        "pass": false
+      },
+      "trend": {
+        "bins": 1,
+        "fitted_change": null,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.011234281280076178,
+        "min_mem_available_fraction": 0.7840970440944445,
+        "max_queue_fraction": 0.0029296875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.09911872161002296,
+        "min_disk_free_bytes": 26816884736,
+        "capacity_events": 0,
+        "pass": false
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.051421547,
+        "pass": true
+      },
+      "pass": false
+    },
+    "tokyo": {
+      "sub_windows": {
+        "count": 0,
+        "max_relative_deviation": null,
+        "pass": false
+      },
+      "trend": {
+        "bins": 1,
+        "fitted_change": null,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.01139152324625309,
+        "min_mem_available_fraction": 0.7815777649149847,
+        "max_queue_fraction": 0.0029296875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.09911878216743486,
+        "min_disk_free_bytes": 26816901120,
+        "capacity_events": 0,
+        "pass": false
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.033076658,
+        "pass": true
+      },
+      "pass": false
+    },
+    "sydney": {
+      "sub_windows": {
+        "count": 0,
+        "max_relative_deviation": null,
+        "pass": false
+      },
+      "trend": {
+        "bins": 1,
+        "fitted_change": null,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.011506412113181113,
+        "min_mem_available_fraction": 0.7840970440944445,
+        "max_queue_fraction": 0.00341796875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.09911872161002296,
+        "min_disk_free_bytes": 26816884736,
+        "capacity_events": 0,
+        "pass": false
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.031962155,
+        "pass": true
+      },
+      "pass": false
+    },
+    "mumbai": {
+      "sub_windows": {
+        "count": 0,
+        "max_relative_deviation": null,
+        "pass": false
+      },
+      "trend": {
+        "bins": 1,
+        "fitted_change": null,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.01153951568500783,
+        "min_mem_available_fraction": 0.7840970440944445,
+        "max_queue_fraction": 0.00537109375,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.09911872161002296,
+        "min_disk_free_bytes": 26816884736,
+        "capacity_events": 0,
+        "pass": false
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.044830243,
+        "pass": true
+      },
+      "pass": false
+    }
+  },
+  "stable": false,
+  "minimum_host_payloads_per_second": 68.26666666666667,
+  "withhold_every": 10,
+  "batch": 1024,
+  "T": 95000,
+  "scope": "one fixed-duration run on seven voters; not a five-run stability result"
+}

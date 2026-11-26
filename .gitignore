@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pem
+*.ppk
+id_rsa*
+id_ed25519*
+.env
+.venv/
+venv*/
+*.tar
+*.tgz
+revision3/results/paired_main/b00_paced/hosts/virginia1/chain.jsonl

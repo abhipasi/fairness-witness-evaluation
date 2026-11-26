@@ -1,0 +1,27 @@
+{"time_ns": 70937244251943, "kind": "start_observed"}
+{"time_ns": 71256949458692, "kind": "protocol_rejected", "round": 49, "message_type": "TIMEOUT"}
+{"time_ns": 71256985631836, "kind": "protocol_rejected", "round": 49, "message_type": "TIMEOUT"}
+{"time_ns": 71259470157319, "kind": "window_start", "round": 50}
+{"time_ns": 71322756923498, "kind": "protocol_rejected", "round": 59, "message_type": "TIMEOUT"}
+{"time_ns": 71322773167403, "kind": "protocol_rejected", "round": 59, "message_type": "TIMEOUT"}
+{"time_ns": 71450224556976, "kind": "protocol_rejected", "round": 79, "message_type": "TIMEOUT"}
+{"time_ns": 71579755223885, "kind": "protocol_rejected", "round": 99, "message_type": "TIMEOUT"}
+{"time_ns": 71644427968174, "kind": "protocol_rejected", "round": 109, "message_type": "TIMEOUT"}
+{"time_ns": 71842103559010, "kind": "protocol_rejected", "round": 139, "message_type": "TIMEOUT"}
+{"time_ns": 71906319963444, "kind": "protocol_rejected", "round": 149, "message_type": "TIMEOUT"}
+{"time_ns": 71970942089624, "kind": "protocol_rejected", "round": 159, "message_type": "TIMEOUT"}
+{"time_ns": 71970991116321, "kind": "protocol_rejected", "round": 159, "message_type": "TIMEOUT"}
+{"time_ns": 72165964336836, "kind": "protocol_rejected", "round": 189, "message_type": "TIMEOUT"}
+{"time_ns": 72166007895446, "kind": "protocol_rejected", "round": 189, "message_type": "TIMEOUT"}
+{"time_ns": 72422855775154, "kind": "protocol_rejected", "round": 229, "message_type": "TIMEOUT"}
+{"time_ns": 72552490775669, "kind": "protocol_rejected", "round": 249, "message_type": "TIMEOUT"}
+{"time_ns": 72617716674982, "kind": "protocol_rejected", "round": 259, "message_type": "TIMEOUT"}
+{"time_ns": 72617732268906, "kind": "protocol_rejected", "round": 259, "message_type": "TIMEOUT"}
+{"time_ns": 72682130812148, "kind": "protocol_rejected", "round": 269, "message_type": "TIMEOUT"}
+{"time_ns": 72810885242996, "kind": "protocol_rejected", "round": 289, "message_type": "TIMEOUT"}
+{"time_ns": 73074884810204, "kind": "protocol_rejected", "round": 329, "message_type": "TIMEOUT"}
+{"time_ns": 73074890749997, "kind": "protocol_rejected", "round": 329, "message_type": "TIMEOUT"}
+{"time_ns": 73077118787255, "kind": "window_cutoff_passed", "round": 330}
+{"time_ns": 73085755126840, "kind": "stop_round_received", "stop_round": 371, "round": 332}
+{"time_ns": 73139287375920, "kind": "protocol_rejected", "round": 339, "message_type": "TIMEOUT"}
+{"time_ns": 73341279875954, "kind": "stop_observed"}

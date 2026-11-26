@@ -1,0 +1,13 @@
+AWS status: validated
+PRIMARY: 0 of 5 planned runs met the predeclared criteria (validated 5, failed 0, not run 0, replacements 0)
+  d_w1024_r01: state=validated stable=False min_rate=158.7 | trend -0.062 subdev 0.075 | failed rules: {'trend': ['virginia1', 'virginia2', 'virginia3', 'ireland', 'tokyo', 'sydney', 'mumbai']}
+  d_w1024_r02: state=validated stable=False min_rate=159.3 | trend -0.054 subdev 0.071 | failed rules: {'trend': ['virginia1', 'virginia2', 'virginia3', 'ireland', 'tokyo', 'sydney', 'mumbai']}
+  d_w1024_r03: state=validated stable=False min_rate=158.7 | trend -0.014 subdev 0.054 | failed rules: {'telemetry': ['virginia2']}
+  d_w1024_r04: state=validated stable=False min_rate=158.7 | trend -0.072 subdev 0.054 | failed rules: {'trend': ['virginia1', 'virginia2', 'virginia3', 'ireland', 'tokyo', 'sydney', 'mumbai'], 'telemetry': ['virginia3']}
+  d_w1024_r05: state=validated stable=False min_rate=158.7 | trend -0.048 subdev 0.054 | failed rules: {'trend': ['sydney', 'mumbai']}
+SECONDARY (pre-data addendum): 3 of 5 met the cycle-aligned criteria
+  d_w1024_r01: stable=True cycles=26 groupdev=0.013 trend=-0.008 C3=True
+  d_w1024_r02: stable=True cycles=27 groupdev=0.011 trend=-0.003 C3=True
+  d_w1024_r03: stable=False cycles=26 groupdev=0.018 trend=-0.012 C3=True
+  d_w1024_r04: stable=False cycles=26 groupdev=0.006 trend=-0.007 C3=True
+  d_w1024_r05: stable=True cycles=26 groupdev=0.017 trend=-0.008 C3=True

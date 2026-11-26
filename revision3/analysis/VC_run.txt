@@ -1,0 +1,10 @@
+Thu Nov 26 08:32:33 UTC 2026
+b05_paced/hosts/ireland exit=0
+b10_paced/hosts/sydney exit=0
+b15_paced/hosts/tokyo exit=0
+b19_paced/hosts/mumbai exit=0
+Thu Nov 26 09:27:18 UTC 2026
+VC_b05_paced_hosts_ireland.json lengths [10, 30, 100] paths [12, 12, 12] COMPLETE
+VC_b10_paced_hosts_sydney.json lengths [10, 30, 100] paths [12, 12, 12] COMPLETE
+VC_b15_paced_hosts_tokyo.json lengths [10, 30, 100] paths [12, 12, 12] COMPLETE
+VC_b19_paced_hosts_mumbai.json lengths [10, 30, 100] paths [12, 12, 12] COMPLETE

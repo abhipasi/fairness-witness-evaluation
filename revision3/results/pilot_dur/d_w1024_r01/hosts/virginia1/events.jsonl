@@ -1,0 +1,23 @@
+{"time_ns": 3946885722562, "kind": "start_observed"}
+{"time_ns": 4009772864331, "kind": "protocol_rejected", "round": 9, "message_type": "TIMEOUT"}
+{"time_ns": 4009806840034, "kind": "protocol_rejected", "round": 9, "message_type": "TIMEOUT"}
+{"time_ns": 4011414272156, "kind": "window_start", "round": 10}
+{"time_ns": 4138924645944, "kind": "protocol_rejected", "round": 29, "message_type": "TIMEOUT"}
+{"time_ns": 4138942795071, "kind": "protocol_rejected", "round": 29, "message_type": "TIMEOUT"}
+{"time_ns": 4267545101390, "kind": "protocol_rejected", "round": 49, "message_type": "TIMEOUT"}
+{"time_ns": 4267554212613, "kind": "protocol_rejected", "round": 49, "message_type": "TIMEOUT"}
+{"time_ns": 4331748168965, "kind": "protocol_rejected", "round": 59, "message_type": "TIMEOUT"}
+{"time_ns": 4331751229377, "kind": "protocol_rejected", "round": 59, "message_type": "TIMEOUT"}
+{"time_ns": 4333327106386, "kind": "window_cutoff_passed", "round": 60}
+{"time_ns": 4342139637123, "kind": "stop_round_received", "stop_round": 100, "round": 62}
+{"time_ns": 4395995791324, "kind": "protocol_rejected", "round": 69, "message_type": "TIMEOUT"}
+{"time_ns": 4396033353260, "kind": "protocol_rejected", "round": 69, "message_type": "TIMEOUT"}
+{"time_ns": 4524182903039, "kind": "protocol_rejected", "round": 89, "message_type": "TIMEOUT"}
+{"time_ns": 4524239642309, "kind": "protocol_rejected", "round": 89, "message_type": "TIMEOUT"}
+{"time_ns": 4588616098298, "kind": "protocol_rejected", "round": 99, "message_type": "TIMEOUT"}
+{"time_ns": 4588645768081, "kind": "protocol_rejected", "round": 99, "message_type": "TIMEOUT"}
+{"time_ns": 4597845728440, "kind": "peer_connection_closed", "error": "ConnectionError('stream closed in frame')"}
+{"time_ns": 4598993995634, "kind": "peer_connection_closed", "error": "ConnectionError('stream closed in frame')"}
+{"time_ns": 4599195505177, "kind": "peer_connection_closed", "error": "ConnectionError('stream closed in frame')"}
+{"time_ns": 4599309336939, "kind": "peer_connection_closed", "error": "ConnectionError('stream closed in frame')"}
+{"time_ns": 4599588280767, "kind": "stop_observed"}

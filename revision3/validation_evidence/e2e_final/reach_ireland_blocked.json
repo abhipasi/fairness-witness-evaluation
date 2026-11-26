@@ -1,0 +1,160 @@
+{
+  "checked_utc": "2026-11-22T06:52:30+00:00",
+  "pairs": 42,
+  "failures": [
+    "mumbai -> ireland",
+    "sydney -> ireland",
+    "tokyo -> ireland",
+    "virginia1 -> ireland",
+    "virginia2 -> ireland",
+    "virginia3 -> ireland"
+  ],
+  "reports": [
+    {
+      "index": 0,
+      "outbound_seconds": {
+        "1": 0.002,
+        "2": 0.002,
+        "4": 2.005,
+        "5": 2.005,
+        "6": 2.005
+      },
+      "inbound_from": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "last_errors": {
+        "3": "TimeoutError('timed out')"
+      },
+      "elapsed_seconds": 10.103
+    },
+    {
+      "index": 1,
+      "outbound_seconds": {
+        "0": 2.515,
+        "2": 2.515,
+        "4": 2.013,
+        "5": 2.014,
+        "6": 2.014
+      },
+      "inbound_from": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "last_errors": {
+        "3": "TimeoutError('timed out')"
+      },
+      "elapsed_seconds": 10.06
+    },
+    {
+      "index": 2,
+      "outbound_seconds": {
+        "0": 2.507,
+        "1": 0.004,
+        "4": 2.006,
+        "5": 2.007,
+        "6": 2.007
+      },
+      "inbound_from": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "last_errors": {
+        "3": "TimeoutError('timed out')"
+      },
+      "elapsed_seconds": 10.078
+    },
+    {
+      "index": 3,
+      "outbound_seconds": {
+        "0": 0.502,
+        "1": 0.502,
+        "2": 0.502,
+        "4": 0.503,
+        "5": 0.503,
+        "6": 0.503
+      },
+      "inbound_from": [],
+      "last_errors": {},
+      "elapsed_seconds": 10.021
+    },
+    {
+      "index": 4,
+      "outbound_seconds": {
+        "0": 0.002,
+        "1": 0.002,
+        "2": 0.003,
+        "5": 2.005,
+        "6": 2.006
+      },
+      "inbound_from": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "last_errors": {
+        "3": "TimeoutError('timed out')"
+      },
+      "elapsed_seconds": 10.015
+    },
+    {
+      "index": 5,
+      "outbound_seconds": {
+        "0": 2.511,
+        "1": 0.005,
+        "2": 0.007,
+        "4": 2.01,
+        "6": 2.01
+      },
+      "inbound_from": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "last_errors": {
+        "3": "TimeoutError('timed out')"
+      },
+      "elapsed_seconds": 10.054
+    },
+    {
+      "index": 6,
+      "outbound_seconds": {
+        "0": 2.525,
+        "1": 0.021,
+        "2": 2.525,
+        "4": 2.024,
+        "5": 2.025
+      },
+      "inbound_from": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "last_errors": {
+        "3": "TimeoutError('timed out')"
+      },
+      "elapsed_seconds": 10.118
+    }
+  ]
+}

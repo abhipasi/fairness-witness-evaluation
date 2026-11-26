@@ -1,0 +1,16 @@
+{"time_ns": 3930971866000, "kind": "start_observed"}
+{"time_ns": 3994723125933, "kind": "protocol_rejected", "round": 9, "message_type": "TIMEOUT"}
+{"time_ns": 3996361564963, "kind": "window_start", "round": 10}
+{"time_ns": 4123788384634, "kind": "protocol_rejected", "round": 29, "message_type": "TIMEOUT"}
+{"time_ns": 4123885803120, "kind": "protocol_rejected", "round": 29, "message_type": "TIMEOUT"}
+{"time_ns": 4252485742358, "kind": "protocol_rejected", "round": 49, "message_type": "TIMEOUT"}
+{"time_ns": 4316669965301, "kind": "protocol_rejected", "round": 59, "message_type": "TIMEOUT"}
+{"time_ns": 4318657994345, "kind": "window_cutoff_passed", "round": 60}
+{"time_ns": 4327074427718, "kind": "stop_round_received", "stop_round": 100, "round": 62}
+{"time_ns": 4380857010619, "kind": "protocol_rejected", "round": 69, "message_type": "TIMEOUT"}
+{"time_ns": 4380975208588, "kind": "protocol_rejected", "round": 69, "message_type": "TIMEOUT"}
+{"time_ns": 4509050659492, "kind": "protocol_rejected", "round": 89, "message_type": "TIMEOUT"}
+{"time_ns": 4509181950651, "kind": "protocol_rejected", "round": 89, "message_type": "TIMEOUT"}
+{"time_ns": 4573577098347, "kind": "protocol_rejected", "round": 99, "message_type": "TIMEOUT"}
+{"time_ns": 4582710165892, "kind": "peer_connection_closed", "error": "ConnectionError('stream closed in frame')"}
+{"time_ns": 4583794705566, "kind": "stop_observed"}

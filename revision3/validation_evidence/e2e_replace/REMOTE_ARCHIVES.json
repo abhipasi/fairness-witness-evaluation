@@ -1,0 +1,13 @@
+{
+  "remote_run": "b00_paced",
+  "accepted": false,
+  "hosts": {
+    "virginia1": "copied",
+    "virginia2": "copied",
+    "virginia3": "copied",
+    "ireland": "copied",
+    "tokyo": "copied",
+    "sydney": "copied",
+    "mumbai": "copied"
+  }
+}

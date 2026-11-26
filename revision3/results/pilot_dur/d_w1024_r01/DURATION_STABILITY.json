@@ -1,0 +1,223 @@
+{
+  "rules": {
+    "sub_window_seconds": 300,
+    "sub_window_step_seconds": 60,
+    "sub_window_tolerance": 0.1,
+    "bin_seconds": 60,
+    "max_fitted_change": 0.05,
+    "max_rss_fraction": 0.7,
+    "min_mem_available_fraction": 0.2,
+    "max_queue_fraction": 0.8,
+    "max_future_buffer_fraction": 0.8,
+    "min_disk_free_fraction": 0.2,
+    "min_disk_free_bytes": 5368709120,
+    "min_telemetry_coverage": 0.99,
+    "max_telemetry_gap_seconds": 3.0
+  },
+  "rules_sha256": "db39ffc0df8382bc0bcca3433e7273c0b1ae5805d691a86d72e5176606ef9060",
+  "artifact_valid": true,
+  "hosts": {
+    "virginia1": {
+      "sub_windows": {
+        "count": 1,
+        "max_relative_deviation": 0.0,
+        "pass": true
+      },
+      "trend": {
+        "bins": 5,
+        "fitted_change": 0.10204081632653059,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.013999372083994197,
+        "min_mem_available_fraction": 0.9046096871054853,
+        "max_queue_fraction": 0.00244140625,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.9658159645822535,
+        "min_disk_free_bytes": 79279263744,
+        "capacity_events": 0,
+        "pass": true
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.029351829,
+        "pass": true
+      },
+      "pass": false
+    },
+    "virginia2": {
+      "sub_windows": {
+        "count": 1,
+        "max_relative_deviation": 0.0,
+        "pass": true
+      },
+      "trend": {
+        "bins": 5,
+        "fitted_change": 0.10204081632653059,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.014131177587955398,
+        "min_mem_available_fraction": 0.9037995063170755,
+        "max_queue_fraction": 0.00244140625,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.9658143179043439,
+        "min_disk_free_bytes": 79279128576,
+        "capacity_events": 0,
+        "pass": true
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.020352413,
+        "pass": true
+      },
+      "pass": false
+    },
+    "virginia3": {
+      "sub_windows": {
+        "count": 1,
+        "max_relative_deviation": 0.0,
+        "pass": true
+      },
+      "trend": {
+        "bins": 5,
+        "fitted_change": 0.10204081632653059,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.014245137469774561,
+        "min_mem_available_fraction": 0.9061968256165175,
+        "max_queue_fraction": 0.003173828125,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.9658273416296294,
+        "min_disk_free_bytes": 79280197632,
+        "capacity_events": 0,
+        "pass": true
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.025438496,
+        "pass": true
+      },
+      "pass": false
+    },
+    "ireland": {
+      "sub_windows": {
+        "count": 1,
+        "max_relative_deviation": 0.0,
+        "pass": true
+      },
+      "trend": {
+        "bins": 5,
+        "fitted_change": 0.10204081632653059,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.01426803552964739,
+        "min_mem_available_fraction": 0.9052966774406279,
+        "max_queue_fraction": 0.002685546875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.9653748046004588,
+        "min_disk_free_bytes": 79243051008,
+        "capacity_events": 0,
+        "pass": true
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.025579621,
+        "pass": true
+      },
+      "pass": false
+    },
+    "tokyo": {
+      "sub_windows": {
+        "count": 1,
+        "max_relative_deviation": 0.0,
+        "pass": true
+      },
+      "trend": {
+        "bins": 5,
+        "fitted_change": 0.10204081632653059,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.014237504783150284,
+        "min_mem_available_fraction": 0.9007150300829622,
+        "max_queue_fraction": 0.002685546875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.9655734538355595,
+        "min_disk_free_bytes": 79259357184,
+        "capacity_events": 0,
+        "pass": true
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.03054546,
+        "pass": true
+      },
+      "pass": false
+    },
+    "sydney": {
+      "sub_windows": {
+        "count": 1,
+        "max_relative_deviation": 0.0,
+        "pass": true
+      },
+      "trend": {
+        "bins": 5,
+        "fitted_change": 0.10204081632653059,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.014097063349263599,
+        "min_mem_available_fraction": 0.9051608156187158,
+        "max_queue_fraction": 0.00341796875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.9656068863870584,
+        "min_disk_free_bytes": 79262101504,
+        "capacity_events": 0,
+        "pass": true
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.022165718,
+        "pass": true
+      },
+      "pass": false
+    },
+    "mumbai": {
+      "sub_windows": {
+        "count": 1,
+        "max_relative_deviation": 0.0,
+        "pass": true
+      },
+      "trend": {
+        "bins": 5,
+        "fitted_change": 0.10204081632653059,
+        "pass": false
+      },
+      "resources": {
+        "max_rss_fraction": 0.014181546180345303,
+        "min_mem_available_fraction": 0.9022770871602815,
+        "max_queue_fraction": 0.00341796875,
+        "max_future_buffer_fraction": 0.0,
+        "min_disk_free_fraction": 0.9655540429959578,
+        "min_disk_free_bytes": 79257763840,
+        "capacity_events": 0,
+        "pass": true
+      },
+      "telemetry": {
+        "coverage": 1.0,
+        "max_gap_seconds": 1.025609968,
+        "pass": true
+      },
+      "pass": false
+    }
+  },
+  "stable": false,
+  "minimum_host_payloads_per_second": 167.25333333333333,
+  "withhold_every": 10,
+  "batch": 1024,
+  "T": 95000,
+  "scope": "one fixed-duration run on seven voters; not a five-run stability result"
+}

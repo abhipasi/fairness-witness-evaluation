@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/claude/fw/verify/aws_run.py", line 532, in <module>
+    main()
+  File "/home/claude/fw/verify/aws_run.py", line 526, in main
+    else: run_campaign(inv,a.campaign,a.limit_seconds,a.min_free_gib,a.max_runs,a.budget_hours,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/fw/verify/aws_run.py", line 443, in run_campaign
+    arm.execute(number, resume=attempt if resumable else None)
+  File "/home/claude/fw/verify/aws_run.py", line 363, in execute
+    self.wait(remote,lambda s:s['worker']['state']=='complete',self.limit)
+  File "/home/claude/fw/verify/aws_run.py", line 304, in wait
+    raise RuntimeError('remote worker failed on '+'; '.join(bad))
+RuntimeError: remote worker failed on tokyo (worker failed, supervisor starting)
+exit 1

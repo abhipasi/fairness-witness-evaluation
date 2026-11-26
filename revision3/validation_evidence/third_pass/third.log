@@ -1,0 +1,123 @@
++ H=/home/claude/fw/e2e
++ P=/home/claude/fw/venv312/bin/python
++ cd /home/claude/fw/new
++ pgrep sshd
++ /usr/sbin/sshd -o PermitRootLogin=prohibit-password -o PasswordAuthentication=no -o MaxStartups=100:30:200 -o MaxSessions=50
++ sed s#/srv/fwroot/fw_e2e_d#/srv/fwroot/fw_e2e_j# /home/claude/fw/e2e/inv.json
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_j.json deploy --out /home/claude/fw/e2e/deploy_j
+++ python3 -c 'import hashlib;print(hashlib.sha256(b'\''e2e-third'\'').hexdigest())'
++ SEED=5e28ba16827037908a7db812ee09086dca164340dc4de396e782f704d5a53428
++ rm -rf /home/claude/fw/e2e/j_pair /home/claude/fw/e2e/j_dur /home/claude/fw/e2e/j_main /home/claude/fw/e2e/j_accept.json
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_j.json prepare --campaign /home/claude/fw/e2e/j_pair --seed-hex 5e28ba16827037908a7db812ee09086dca164340dc4de396e782f704d5a53428 --blocks 2 --batch 64 --warmup 1 --measured 3
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_j.json run --campaign /home/claude/fw/e2e/j_pair --limit-seconds 1800 --min-free-gib 1
+Traceback (most recent call last):
+  File "/home/claude/fw/new/aws_run.py", line 608, in <module>
+    main()
+  File "/home/claude/fw/new/aws_run.py", line 600, in main
+    else: run_campaign(inv,a.campaign,a.limit_seconds,a.min_free_gib,a.max_runs,a.budget_hours,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/fw/new/aws_run.py", line 440, in run_campaign
+    raise ValueError('main campaigns require --pilot-acceptance PILOT_ACCEPTANCE.json (or --pilot for the pilot itself)')
+ValueError: main campaigns require --pilot-acceptance PILOT_ACCEPTANCE.json (or --pilot for the pilot itself)
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_j.json run --campaign /home/claude/fw/e2e/j_pair --limit-seconds 1800 --min-free-gib 1 --pilot
+Validated b00_paced
+Validated b00_low
+Validated b01_low
+Validated b01_paced
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_j.json prepare-duration --campaign /home/claude/fw/e2e/j_dur --seed-hex 5e28ba16827037908a7db812ee09086dca164340dc4de396e782f704d5a53428 --repetitions 2 --warmup-seconds 20 --window-seconds 60 --stop-margin-rounds 10 --tail-limit-seconds 600
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_j.json run --campaign /home/claude/fw/e2e/j_dur --limit-seconds 3600 --min-free-gib 1 --skip-reach --duration-min-free-fraction 0 --continue-after-failure --pilot
++ grep -q '"state": "started"' /home/claude/fw/e2e/j_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/j_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/j_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/j_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/j_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/j_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/j_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/j_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/j_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/j_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/j_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/j_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 5
++ touch /srv/fwhost6/fw_e2e_j/runs/d_w1024_r01/hosts/STOP
++ echo INJECTED_STOP_SYDNEY
+INJECTED_STOP_SYDNEY
+d_w1024_r01: FAILED and retained (remote worker failed on sydney (worker failed, supervisor failed: worker exited 1)); raw host files preserved; continuing with the next planned run
+Validated d_w1024_r02
++ echo 'duration exit 0'
+duration exit 0
++ /home/claude/fw/venv312/bin/python pilot_check.py --paired /home/claude/fw/e2e/j_pair --duration /home/claude/fw/e2e/j_dur --out /home/claude/fw/e2e/j_pilot_check.json
+PILOT FAILED:
+  d_w1024_r01: attempt state failed
+  disk: virginia1 has 20.8 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve
+  disk: virginia2 has 20.8 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve
+  disk: virginia3 has 20.8 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve
+  disk: ireland has 20.8 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve
+  disk: tokyo has 20.8 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve
+  disk: sydney has 20.8 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve
+  disk: mumbai has 20.8 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve
+  disk: controller has 20.1 GiB free; main campaign needs ~249.9 GiB
+Projected main campaign: paired ~19.5 h, duration ~3.6 h, ~35.7 GiB per worker, ~250 GiB on the controller
++ echo 'pilot_check exit 1'
+pilot_check exit 1
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_j.json prepare --campaign /home/claude/fw/e2e/j_main --seed-hex 5e28ba16827037908a7db812ee09086dca164340dc4de396e782f704d5a53428 --blocks 2 --batch 64 --warmup 1 --measured 3
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_j.json run --campaign /home/claude/fw/e2e/j_main --limit-seconds 1800 --min-free-gib 1 --pilot-acceptance /home/claude/fw/e2e/j_pilot_check.json
+Traceback (most recent call last):
+  File "/home/claude/fw/new/aws_run.py", line 608, in <module>
+    main()
+  File "/home/claude/fw/new/aws_run.py", line 600, in main
+    else: run_campaign(inv,a.campaign,a.limit_seconds,a.min_free_gib,a.max_runs,a.budget_hours,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/fw/new/aws_run.py", line 445, in run_campaign
+    acceptance = None if pilot else check_pilot_acceptance(pilot_acceptance, manifest, inv)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/fw/new/aws_run.py", line 259, in check_pilot_acceptance
+    if acc.get('pass') is not True: raise ValueError('pilot acceptance report does not pass')
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: pilot acceptance report does not pass
++ python3 -c '
+import json;r=json.load(open('\''/home/claude/fw/e2e/j_pilot_check.json'\''));r['\''pass'\'']=True;r['\''failures'\'']=[];r['\''HARNESS_ONLY'\'']='\''pass flag set by hand to test the main path'\''
+json.dump(r,open('\''/home/claude/fw/e2e/j_accept.json'\'','\''w'\''),indent=1)'
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_j.json run --campaign /home/claude/fw/e2e/j_main --limit-seconds 1800 --min-free-gib 1 --skip-reach --pilot-acceptance /home/claude/fw/e2e/j_accept.json
+Traceback (most recent call last):
+  File "/home/claude/fw/new/aws_run.py", line 608, in <module>
+    main()
+  File "/home/claude/fw/new/aws_run.py", line 600, in main
+    else: run_campaign(inv,a.campaign,a.limit_seconds,a.min_free_gib,a.max_runs,a.budget_hours,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/fw/new/aws_run.py", line 504, in run_campaign
+    arm.execute(number, resume=attempt if resumable else None)
+  File "/home/claude/fw/new/aws_run.py", line 377, in execute
+    rpc(self.inv,h,'launch',run=remote,launch=launch,limit_seconds=self.limit)
+  File "/home/claude/fw/new/aws_run.py", line 75, in rpc
+    return json.loads(ssh(host, script, json.dumps({'action':action, **kwargs}), timeout=timeout))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/fw/new/aws_run.py", line 69, in ssh
+    return command(['ssh', *SSH_OPTIONS, host['ssh_alias'], script], stdin, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/fw/new/aws_run.py", line 64, in command
+    raise RuntimeError(f'{args[0]} failed ({result.returncode}): {result.stderr[-4000:]}')
+RuntimeError: ssh failed (1): Traceback (most recent call last):
+  File "/srv/fwroot/fw_e2e_j/package/remote_agent.py", line 188, in <module>
+    else: print(json.dumps(execute(json.load(sys.stdin))))
+                           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/fwroot/fw_e2e_j/package/remote_agent.py", line 154, in execute
+    run.mkdir(parents=True, exist_ok=False); (run/'hosts').mkdir()
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/pathlib/_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: '/srv/fwroot/fw_e2e_j/runs/b00_paced'
+
++ exit 1

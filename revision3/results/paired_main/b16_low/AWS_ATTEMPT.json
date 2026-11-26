@@ -1,0 +1,9 @@
+{
+  "state": "validated",
+  "attempt": 1,
+  "remote_run": "b16_low",
+  "limit_seconds": 7200,
+  "started_utc": "2026-11-25T21:39:14+00:00",
+  "updated_utc": "2026-11-25T21:52:13+00:00",
+  "finished_utc": "2026-11-25T21:52:13+00:00"
+}

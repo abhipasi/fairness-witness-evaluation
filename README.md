@@ -1,104 +1,71 @@
-# Fairness Witness — implementation and evaluation artifacts
+# Fairness Witness — Experimental Evaluation
 
-Artifacts supporting *Fairness Witness: Verifiable Stake-Proportional Leader
-Selection Using VDF-Paced Consensus Under Partial Synchrony* (IEEE Access,
-manuscript Access-2026-33858).
+Code, evidence and analysis for the IEEE Access manuscript *Fairness Witness: Implementation and
+Measurement of VDF-Paced Stake Selection with Full-History Verification* (A. A. Pasi, A. Dalvi,
+N. More, S. Korde, I. N. A. Siddavatam).
 
-The repository holds two layers of evidence, kept separate because they were
-produced for different purposes.
+**Archived release (cite this):** Zenodo, version `revision3-2026-11-26`,
+DOI [10.5281/zenodo.22824834](https://doi.org/10.5281/zenodo.22824834).
+This repository is the development copy; the Zenodo record is the fixed version the manuscript cites.
 
-**Stage evidence** (`stage*/`, plus three extras) is the incremental
-development record: each directory is self-contained, with code, raw data,
-analysis and a README covering objective, method and results for that stage.
-These were built as the implementation was developed and reviewer items were
-addressed.
+## Current evidence: `revision3/`
 
-**Campaign evidence** (`<campaign>/`) is the set of measurement campaigns
-behind the figures reported in the article. Each directory carries its own
-README giving objective, procedure and SHA-256 provenance. The measurement
-records themselves are several gigabytes and are archived at [ARCHIVE DOI],
-with per-file checksums in `RECORDS_SHA256.txt` here, so any record behind any
-reported figure can be located and verified.
+Everything reported in the revised manuscript comes from this folder (seven AWS hosts, one voting
+identity per host, n = 7, f = 2, quorum 5).
 
-## Deployment
+| Folder | Contents |
+|---|---|
+| `revision3/run_package/` | The exact source and build used for every measurement (run package SHA-256 `6cd90a5f28be24be18e033cd45ad9f08387085456ca50a5953eb4289920f978b`): protocol core, worker, SSH coordinator, collector, predeclared analyses, pilot gate, tests and runbook. |
+| `revision3/results/` | Results of the 25–26 November 2026 AWS campaigns: plans, seeds, per-host timings, events, telemetry and summaries for every run; `paired_main/PAIRED_RESULTS.json`, `duration_main/DURATION_RESULTS.json`, `VERIFICATION_COMPARISON.json`; both pilot reports. Unpacked from `FW_results_bundle_26Nov.tgz` (SHA-256 `92f45a1b2f194ebed7782409ae58a6423b7b6593ad892303a2da5aa8d2c08cbb`). |
+| `revision3/analysis/` | Read-only scripts that produce each number in the manuscript, their outputs, and `TRACE.md`, which maps every table and figure to its source. |
+| `revision3/w1024_addendum/` | The pre-data addendum defining the secondary, cycle-aligned duration analysis, with its hashes. |
+| `revision3/validation_evidence/` | Validation of the build before launch (tests and simulated seven-host runs). |
 
-All campaigns other than the fault-injection validation ran on seven AWS hosts
-in five geographic regions — Virginia ×3, Ireland, Tokyo, Sydney, Mumbai —
-carrying 7+7+7+7+7+7+6 = 48 logical validator identities. All 48 belong to the
-fixed voting set; the seven hosts are not a sampled committee. Finality uses a
-count quorum of q = 32 with f = 15, while initial leader selection is
-stake-weighted. Shared administration and correlated host exposure are
-limitations of this deployment, stated as such in the article.
+### Reproducing a number
 
-The fault-injection validation is loopback and single-host, and its directory
-says so.
-
-## Stage evidence
-
-| Stage | Directory | Status |
-|---|---|---|
-| 0 — Baseline protocol validation | `stage0_baseline/` | Complete |
-| 1 — VDF integration validation | `stage1_vdf/` | Complete |
-| 2 — Fairness Witness validation | `stage2_fairness/` | Complete |
-| 3 — Byzantine security testing | `stage3_byzantine_security/` | Complete |
-| 4 — BFT finality validation | `stage4_bft_finality/` | Complete |
-| Light-client / authenticated stake verification | `stage_lightclient/` | Complete |
-| Witness size, measured | `witness_size_measurement/` | Complete |
-| No-VDF baseline (unpaired) | `comment16_novdf_baseline/` | Complete |
-
-`MANUSCRIPT_EVIDENCE_INDEX.md` maps each of these to the summary prepared for
-manuscript use. Note that section names in that index refer to an earlier
-manuscript structure and do not all correspond to sections in the submitted
-version.
-
-## Campaign evidence
-
-| Directory | Article section | What it supports |
-|---|---|---|
-| `linked_correctness/` | Linked WAN Correctness | The linked v3 correctness run on the deployed topology |
-| `witness_bundles/` | Measured Full-History Bundles | Serialised evidence bundles and verifier timings across history prefixes and hosts |
-| `throughput_shortwindow/` | Linked v3 WAN Finalized-Payload Throughput | Short-window throughput with VDF work inside the measured window |
-| `duration_campaign/` | Predeclared Duration Campaign | The 15 predeclared attempts, including retained failures |
-| `withholding_study/` | Audited Look-Ahead Withholding Contrasts | Seed-level records of the predeclared withholding contrasts |
-| `pacing_contrast/` | Controlled Pacing Contrast | 20 paired blocks varying only the pacing parameter |
-| `release_timing_pilot/` | Release-Timing Pilot and Native Selection Audit | The pilot, at the scope its own plan declares |
-| `fault_injection/` | Fault-Injection Validation | Loopback single-host fault injection |
-| `consensus_v2_exploratory/` | — | Exploratory runs on earlier prototype versions. **Not evidence for any claim in the article.** |
-
-## Relationship between the two layers
-
-`comment16_novdf_baseline/` and `pacing_contrast/` both vary the pacing
-parameter on the same deployment and should be read together. The former is an
-unpaired comparison of two runs, 500 rounds per arm, reporting a
-goodness-of-fit test over validator identities. The latter is a block-paired
-design, 5,000 rounds per arm, reporting regional share of initial selection
-with interval estimates. The article reports the second and describes the
-first as its predecessor.
-
-## Verifying
-
-```bash
-sha256sum -c ARCHIVES_SHA256.txt    # archives as downloaded
-sha256sum -c RECORDS_SHA256.txt     # individual records, after extraction
-sha256sum -c CODE_SHA256.txt        # the implementation
+```
+python3 revision3/analysis/stages_per_host.py revision3/results
 ```
 
-`RECORDS_SHA256.txt` was generated from the same file list that was packed, so
-every entry corresponds to a file present in the archives.
+`revision3/analysis/TRACE.md` says which script or result file supports each table and figure.
 
-## What replay establishes
+### Labels
 
-Replay uses the same verification implementation as the experiments. It
-establishes that the retained records are internally consistent with one
-another and with the frozen implementation. It does not establish independent
-mathematical correctness, external provenance, or production security. The VDF
-implementation is a research construction over an RSA-2048 group; it is
-unaudited and not hardened.
+* **Predeclared:** pilot gate rules, paired analysis, primary duration stability rules.
+* **Pre-data addendum:** the secondary, cycle-aligned duration analysis, hashed before any main
+  duration data existed.
+* **Exploratory / post hoc:** the bin-origin sensitivity analysis (`trend_offset.py`) and the
+  telemetry-spacing diagnosis (`duration_telemetry.py`).
 
-## Citing
+### Not in this repository
 
-[CITATION — from the Zenodo record once minted]
+* **One complete chain file** (`paired_main/b00_paced/hosts/virginia1/chain.jsonl`, 137 MB) is
+  over GitHub's 100 MB file limit. It is inside `FW_results_bundle_26Nov.tgz` on Zenodo and is
+  needed only to rerun the verification comparison.
+* **Complete raw per-host records** (about 266 GiB) are in cold storage and available from the
+  corresponding author on request. Their archive hashes are listed in the Zenodo README.
+* **Credentials.** Validator keys are public deterministic research keys. No SSH or cloud
+  credentials are included. The public IP addresses in the results belonged to AWS instances
+  that have since been terminated.
+
+## Earlier studies (not evidence for the revised manuscript)
+
+The `stage*`, `comment16_novdf_baseline`, `stage_lightclient` and `witness_size_measurement`
+folders and `MANUSCRIPT_EVIDENCE_INDEX.md` come from earlier revisions, run with 48 identities on
+seven hosts. They are kept for the record but are not used as evidence in the revised manuscript,
+with one labelled exception: the loopback fault-injection check (Section VII-G of the manuscript).
+
+## Limits
+
+This is a research prototype. The RSA-2048 modulus came from a single-party setup, so the delay
+function's unknown-order and sequentiality properties hold only if that setup is trusted.
+The results are engineering measurements, not security guarantees.
 
 ## Licence
 
-[LICENCE]
+Code: MIT. Data and documentation: CC BY 4.0. See `LICENSE`.
+
+## Contact
+
+Abhijeet A. Pasi, K J Somaiya School of Engineering, Somaiya Vidyavihar University, Mumbai —
+abhijeet.pasi@somaiya.edu

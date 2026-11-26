@@ -1,0 +1,204 @@
+{
+ "selection_share": {
+  "rows": [
+   {
+    "host": "virginia1",
+    "low_mean": 15.14,
+    "paced_mean": 14.26,
+    "diff_paced_minus_low_pp": -0.8799999999999999,
+    "ci95": [
+     -2.561673987942143,
+     0.8016739879421431
+    ],
+    "wilcoxon_p": 0.2979316711425781,
+    "n_nonzero": 19,
+    "holm_p": 1.0
+   },
+   {
+    "host": "virginia2",
+    "low_mean": 13.44,
+    "paced_mean": 14.7,
+    "diff_paced_minus_low_pp": 1.26,
+    "ci95": [
+     -0.27086989130081984,
+     2.7908698913008196
+    ],
+    "wilcoxon_p": 0.061649322509765625,
+    "n_nonzero": 19,
+    "holm_p": 0.4315452575683594
+   },
+   {
+    "host": "virginia3",
+    "low_mean": 13.84,
+    "paced_mean": 13.06,
+    "diff_paced_minus_low_pp": -0.7800000000000001,
+    "ci95": [
+     -2.0648185181405014,
+     0.5048185181405013
+    ],
+    "wilcoxon_p": 0.5209617614746094,
+    "n_nonzero": 19,
+    "holm_p": 1.0
+   },
+   {
+    "host": "ireland",
+    "low_mean": 14.5,
+    "paced_mean": 14.66,
+    "diff_paced_minus_low_pp": 0.15999999999999998,
+    "ci95": [
+     -1.158718771376178,
+     1.4787187713761778
+    ],
+    "wilcoxon_p": 0.9930419921875,
+    "n_nonzero": 18,
+    "holm_p": 1.0
+   },
+   {
+    "host": "tokyo",
+    "low_mean": 14.22,
+    "paced_mean": 14.379999999999999,
+    "diff_paced_minus_low_pp": 0.1599999999999997,
+    "ci95": [
+     -1.314560054830584,
+     1.6345600548305834
+    ],
+    "wilcoxon_p": 0.9921722412109375,
+    "n_nonzero": 19,
+    "holm_p": 1.0
+   },
+   {
+    "host": "sydney",
+    "low_mean": 14.2,
+    "paced_mean": 13.94,
+    "diff_paced_minus_low_pp": -0.26000000000000006,
+    "ci95": [
+     -1.4842424901595666,
+     0.9642424901595665
+    ],
+    "wilcoxon_p": 0.553192138671875,
+    "n_nonzero": 16,
+    "holm_p": 1.0
+   },
+   {
+    "host": "mumbai",
+    "low_mean": 14.66,
+    "paced_mean": 15.0,
+    "diff_paced_minus_low_pp": 0.3399999999999997,
+    "ci95": [
+     -0.5995200692566047,
+     1.279520069256604
+    ],
+    "wilcoxon_p": 0.49185752868652344,
+    "n_nonzero": 20,
+    "holm_p": 1.0
+   }
+  ],
+  "max_abs_ci_endpoint_pp": 2.7908698913008196,
+  "min_holm_p": 0.4315452575683594,
+  "pooled_chi2_df6": 5.67239730604566,
+  "cramers_v": 0.023816795137141477,
+  "counts": {
+   "low": [
+    757,
+    672,
+    692,
+    725,
+    711,
+    710,
+    733
+   ],
+   "paced": [
+    713,
+    735,
+    653,
+    733,
+    719,
+    697,
+    750
+   ]
+  }
+ },
+ "w1024": {
+  "runs": [
+   {
+    "run": "d_w1024_r01",
+    "rate_min_host": 158.72,
+    "stable_primary": false,
+    "total_rounds": 371,
+    "measured_rounds": 279,
+    "withheld_rounds": 37,
+    "withheld_recovered_view1": 37,
+    "unexpected_recoveries": 0
+   },
+   {
+    "run": "d_w1024_r02",
+    "rate_min_host": 159.2888888888889,
+    "stable_primary": false,
+    "total_rounds": 371,
+    "measured_rounds": 280,
+    "withheld_rounds": 37,
+    "withheld_recovered_view1": 37,
+    "unexpected_recoveries": 0
+   },
+   {
+    "run": "d_w1024_r03",
+    "rate_min_host": 158.72,
+    "stable_primary": false,
+    "total_rounds": 371,
+    "measured_rounds": 279,
+    "withheld_rounds": 37,
+    "withheld_recovered_view1": 37,
+    "unexpected_recoveries": 0
+   },
+   {
+    "run": "d_w1024_r04",
+    "rate_min_host": 158.72,
+    "stable_primary": false,
+    "total_rounds": 371,
+    "measured_rounds": 279,
+    "withheld_rounds": 37,
+    "withheld_recovered_view1": 37,
+    "unexpected_recoveries": 0
+   },
+   {
+    "run": "d_w1024_r05",
+    "rate_min_host": 158.72,
+    "stable_primary": false,
+    "total_rounds": 371,
+    "measured_rounds": 279,
+    "withheld_rounds": 37,
+    "withheld_recovered_view1": 37,
+    "unexpected_recoveries": 0
+   }
+  ],
+  "rate_mean": 158.83377777777778,
+  "rate_range": [
+   158.72,
+   159.2888888888889
+  ]
+ },
+ "correctness": {
+  "finalised_rounds_main": 12655,
+  "final_view_histogram": {
+   "0": 12470,
+   "1": 185
+  },
+  "host_finality_observations": 88585
+ },
+ "events_all_phases": {
+  "start_observed": 315,
+  "peer_connection_closed": 839,
+  "stop_observed": 315,
+  "protocol_rejected": 792,
+  "window_start": 35,
+  "window_cutoff_passed": 35,
+  "stop_round_received": 35
+ },
+ "bundle_bytes": {
+  "10": 5306379,
+  "30": 15917179,
+  "100": 53054979
+ },
+ "anchor_bytes_raw_file": 1085,
+ "per_record_bytes_from_bundles": 530540.0
+}

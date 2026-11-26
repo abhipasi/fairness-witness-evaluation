@@ -1,0 +1,20 @@
+median_round_latency_ms
+  low 969.4 [956.3, 985.5]
+  paced 4285.6 [4269.2, 4303.0]
+  diff 3316.2 [3300.4, 3330.2]
+  ratio 4.423 [4.362, 4.476]
+minimum_host_rate_payloads_per_second
+  low 1011.4 [996.8, 1022.5]
+  paced 233.9 [233.2, 234.5]
+  diff -777.6 [-788.4, -763.3]
+  ratio 0.231 [0.229, 0.234]
+view_zero_spread_ms {'low': '32.5 [28.2, 37.1]', 'paced': '151.0 [137.2, 164.4]', 'difference_paced_minus_low': '118.5 [104.9, 131.7]'}
+recovery {'low': (0.0, 0), 'paced': (0.0, 0)}
+events_during_measurement {'low': {}, 'paced': {}}
+r01 virginia1 cycles 26 C1 True 0.013 C2 True -0.008
+r01 virginia2 cycles 26 C1 True 0.014 C2 True -0.008
+r01 virginia3 cycles 26 C1 True 0.013 C2 True -0.008
+r01 ireland cycles 26 C1 True 0.015 C2 True -0.008
+r01 tokyo cycles 26 C1 True 0.013 C2 True -0.007
+r01 sydney cycles 26 C1 True 0.013 C2 True -0.005
+r01 mumbai cycles 26 C1 True 0.014 C2 True -0.007

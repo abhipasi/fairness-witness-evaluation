@@ -1,0 +1,1 @@
+Wed Nov 25 08:51:18 UTC 2026 controller volume grown 100->400 GiB after pilot_check attempt 1 (disk rule only)

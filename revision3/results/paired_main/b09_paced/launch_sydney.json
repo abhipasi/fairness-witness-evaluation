@@ -1,0 +1,145 @@
+{
+  "index": 5,
+  "hosts": [
+    {
+      "region": "virginia1",
+      "host": "34.204.191.106",
+      "port": 41000
+    },
+    {
+      "region": "virginia2",
+      "host": "100.48.53.4",
+      "port": 41000
+    },
+    {
+      "region": "virginia3",
+      "host": "3.214.184.106",
+      "port": 41000
+    },
+    {
+      "region": "ireland",
+      "host": "18.201.11.232",
+      "port": 41000
+    },
+    {
+      "region": "tokyo",
+      "host": "13.112.217.186",
+      "port": 41000
+    },
+    {
+      "region": "sydney",
+      "host": "32.236.241.83",
+      "port": 41000
+    },
+    {
+      "region": "mumbai",
+      "host": "65.2.5.19",
+      "port": 41000
+    }
+  ],
+  "plan": {
+    "version": "revision2-linked-v3",
+    "n": 7,
+    "f": 2,
+    "q": 5,
+    "regions": [
+      "virginia1",
+      "virginia2",
+      "virginia3",
+      "ireland",
+      "tokyo",
+      "sydney",
+      "mumbai"
+    ],
+    "stakes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "genesis": {
+      "version": 3,
+      "chain": "504149525f3039",
+      "seed": "848df33f49174278e08cb8aba4807cf5482d986cdf5aa73529dbaf5250523777",
+      "snapshot": "ac5c2c389ea0a69252cae13e002fcd2e8c248571fa5736c221f0425bf203511b",
+      "T": 95000,
+      "f": 2,
+      "modulus": "62e3f76a7335e117dea1be5141a29dae6c1c095bfad4307a86d0b28d2db70aa4"
+    },
+    "snapshot": {
+      "domain_separator": "STAKE_SNAPSHOT_V1",
+      "n_validators": 7,
+      "total_stake": 7,
+      "commitment_sha256": "ac5c2c389ea0a69252cae13e002fcd2e8c248571fa5736c221f0425bf203511b",
+      "validators": [
+        {
+          "validator_id": 0,
+          "public_key_hex": "94d593b5fe3008de9326a288ad4c7afb4beb1d2023bdae15b0738398aed0c5de",
+          "stake": 1,
+          "interval_start": 0,
+          "interval_end": 1
+        },
+        {
+          "validator_id": 1,
+          "public_key_hex": "95d4ad43b6d8402520632f938ed3e8552a53a3f2e8f4c0d457f51d83600cda59",
+          "stake": 1,
+          "interval_start": 1,
+          "interval_end": 2
+        },
+        {
+          "validator_id": 2,
+          "public_key_hex": "1fb7f53fb4ee58c1a7294ba122aab57815b670ccec00740e6b89a6daa83bd10b",
+          "stake": 1,
+          "interval_start": 2,
+          "interval_end": 3
+        },
+        {
+          "validator_id": 3,
+          "public_key_hex": "be4661a8618bbb345a377a80c79e9af405b156514d3d3b8b475659e738296592",
+          "stake": 1,
+          "interval_start": 3,
+          "interval_end": 4
+        },
+        {
+          "validator_id": 4,
+          "public_key_hex": "20e665e3af2be0cab0520d9bd24f4658d59844191f710fb99887d44a1a6610a4",
+          "stake": 1,
+          "interval_start": 4,
+          "interval_end": 5
+        },
+        {
+          "validator_id": 5,
+          "public_key_hex": "cbc50d1723e51094a5b634aee785264a52dd09a21cf1a4bf7844f6964c78fdf3",
+          "stake": 1,
+          "interval_start": 5,
+          "interval_end": 6
+        },
+        {
+          "validator_id": 6,
+          "public_key_hex": "26b88e2ae203ce10be80a75ab8d21f2b871a165407eaf513ec6ffd7b0c1b14e2",
+          "stake": 1,
+          "interval_start": 6,
+          "interval_end": 7
+        }
+      ]
+    },
+    "batch": 1024,
+    "warmup_rounds": 20,
+    "measured_rounds": 250,
+    "timeout_seconds": 20.0,
+    "round_max_seconds": 180,
+    "barrier_seconds": 180,
+    "frame_timeout_seconds": 30,
+    "send_deadline_seconds": 90,
+    "withhold_every": 0,
+    "mode": "rounds",
+    "duration": null,
+    "key_scope": "PUBLIC DETERMINISTIC RESEARCH KEYS; not secure validator custody",
+    "setup_scope": "single-party research RSA setup; factor erasure not established"
+  },
+  "plan_pin": "51413ac2c6580da08b2205ee55b4a2264d02b111eb251be2ceb72f6eecba6c93",
+  "output": "/home/ubuntu/fw_main/runs/b09_paced/hosts/sydney"
+}

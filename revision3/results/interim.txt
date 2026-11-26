@@ -1,0 +1,20 @@
+complete blocks: 12  (INTERIM, virginia-clock spans, not the predeclared analysis)
+block  low_rate  paced_rate  low_ms  paced_ms  low_spread  paced_spread
+ b00    1028.0       233.8     952      4255          13           161
+ b01    1007.2       233.4     966      4291          23           174
+ b02    1026.9       235.0     941      4260          31           151
+ b03    1018.6       235.4     958      4271          24           146
+ b04    1040.5       234.2     938      4231          28           149
+ b05    1021.6       235.9     965      4259          29           134
+ b06    1008.5       235.3     961      4239          29           141
+ b07    1038.1       235.3     931      4243          49           145
+ b08    1002.6       233.9     981      4302          25           119
+ b09     972.4       235.1    1018      4228          23           147
+ b10     896.9       229.8    1088      4378          29            76
+ b11    1007.0       234.3     980      4276          44           133
+
+finality-time ratio paced/low (geo-mean): 4.39x  95% CI 4.30-4.47
+throughput ratio paced/low (geo-mean):    0.233  95% CI 0.229-0.238
+low:   1013.5 payloads/s, 963 ms median round
+paced: 234.6 payloads/s, 4260 ms median round
+paced between-host median spread: 145 ms (all rounds view-zero)

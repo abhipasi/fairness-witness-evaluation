@@ -1,0 +1,6 @@
+{"time_ns": 37045769186440, "kind": "start_observed"}
+{"time_ns": 38232079953633, "kind": "peer_connection_closed", "error": "ConnectionError('stream closed in frame')"}
+{"time_ns": 38233107774179, "kind": "peer_connection_closed", "error": "ConnectionError('stream closed in frame')"}
+{"time_ns": 38233316109788, "kind": "peer_connection_closed", "error": "ConnectionError('stream closed in frame')"}
+{"time_ns": 38233487704999, "kind": "peer_connection_closed", "error": "ConnectionError('stream closed in frame')"}
+{"time_ns": 38233844203196, "kind": "stop_observed"}

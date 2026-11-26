@@ -1,0 +1,19 @@
+{
+  "state": "validated",
+  "attempt": 1,
+  "remote_run": "d_w1024_r02",
+  "limit_seconds": 7200,
+  "started_utc": "2026-11-26T02:09:31+00:00",
+  "updated_utc": "2026-11-26T03:00:42+00:00",
+  "stop_round": 371,
+  "rounds_at_cutoff": [
+    331,
+    331,
+    331,
+    331,
+    331,
+    331,
+    331
+  ],
+  "finished_utc": "2026-11-26T03:00:42+00:00"
+}

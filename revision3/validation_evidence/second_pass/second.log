@@ -1,0 +1,64 @@
++ H=/home/claude/fw/e2e
++ P=/home/claude/fw/venv312/bin/python
++ cd /home/claude/fw/new
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_i.json deploy --out /home/claude/fw/e2e/deploy_i
+++ python3 -c 'import hashlib;print(hashlib.sha256(b'\''e2e-second'\'').hexdigest())'
++ SEED=3d0a54b9627fbaf1932d3d4c1e990a50163fc2a781cd680467e3d7f40b99fc40
++ rm -rf /home/claude/fw/e2e/i_pair /home/claude/fw/e2e/i_dur
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_i.json prepare --campaign /home/claude/fw/e2e/i_pair --seed-hex 3d0a54b9627fbaf1932d3d4c1e990a50163fc2a781cd680467e3d7f40b99fc40 --blocks 2 --batch 64 --warmup 1 --measured 3
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_i.json run --campaign /home/claude/fw/e2e/i_pair --limit-seconds 1800 --min-free-gib 1
+Validated b00_paced
+Validated b00_low
+Validated b01_low
+Validated b01_paced
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_i.json prepare-duration --campaign /home/claude/fw/e2e/i_dur --seed-hex 3d0a54b9627fbaf1932d3d4c1e990a50163fc2a781cd680467e3d7f40b99fc40 --repetitions 2 --warmup-seconds 20 --window-seconds 60 --stop-margin-rounds 10 --tail-limit-seconds 600
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_i.json run --campaign /home/claude/fw/e2e/i_dur --limit-seconds 3600 --min-free-gib 1 --skip-reach --duration-min-free-fraction 0 --continue-after-failure
++ grep -q '"state": "started"' /home/claude/fw/e2e/i_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/i_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/i_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/i_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/i_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/i_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/i_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/i_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/i_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/i_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/i_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/i_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 1
++ grep -q '"state": "started"' /home/claude/fw/e2e/i_dur/d_w1024_r01/AWS_ATTEMPT.json
++ sleep 5
++ touch /srv/fwhost6/fw_e2e_i/runs/d_w1024_r01/hosts/STOP
++ echo INJECTED_STOP_SYDNEY
+INJECTED_STOP_SYDNEY
+d_w1024_r01: FAILED and retained (remote worker failed on sydney (worker failed, supervisor failed: worker exited 1)); continuing with the next planned run
+Validated d_w1024_r02
++ echo 'duration run exit 0'
+duration run exit 0
++ /home/claude/fw/venv312/bin/python pilot_check.py --paired /home/claude/fw/e2e/i_pair --duration /home/claude/fw/e2e/i_dur --out /home/claude/fw/e2e/i_pilot_check.json
+PILOT FAILED:
+  d_w1024_r01: attempt state failed
+  disk: virginia1 has 23.1 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve
+  disk: virginia2 has 23.1 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve
+  disk: virginia3 has 23.1 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve
+  disk: ireland has 23.1 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve
+  disk: tokyo has 23.1 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve
+  disk: sydney has 23.1 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve
+  disk: mumbai has 23.1 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve
+  disk: controller has 22.3 GiB free; main campaign needs ~250.2 GiB
+Projected main campaign: paired ~19.3 h, duration ~3.6 h, ~35.7 GiB per worker, ~250 GiB on the controller
++ echo 'pilot_check exit 1'
+pilot_check exit 1
++ echo SECOND_E2E_DONE
+SECOND_E2E_DONE

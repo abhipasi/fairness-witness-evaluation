@@ -1,0 +1,19 @@
+{"source": "paired_main/b00_paced/hosts/virginia1", "samples_ok": true, "full_replay_ms": {"10": 307.427478, "30": 874.554743, "100": 2908.896012}, "per_record_ms_L100": 29.088960120000003, "suffix50_per_record_ms": 27.18912876, "last_record_ms": 24.271875, "incremental_ms": 24.019637, "create_p99_ms": 2432.53123, "vdf_ms_per_record_L100": 11.89311708, "share_pct": {"hex_serialization": 2.4, "json_serialization": 32.1, "other": 19.0, "signature_verification": 8.4, "vdf_verification": 38.1}, "crypto_pct": 46.5, "encoding_pct": 34.5}
+{"source": "paired_main/b05_paced/hosts/ireland", "samples_ok": true, "full_replay_ms": {"10": 267.571661, "30": 814.673209, "100": 2804.335556}, "per_record_ms_L100": 28.04335556, "suffix50_per_record_ms": 27.208472320000002, "last_record_ms": 31.438718, "incremental_ms": 31.029345, "create_p99_ms": 2335.006005, "vdf_ms_per_record_L100": 10.90049366, "share_pct": {"hex_serialization": 2.5, "json_serialization": 33.1, "other": 19.7, "signature_verification": 8.7, "vdf_verification": 36.1}, "crypto_pct": 44.8, "encoding_pct": 35.6}
+{"source": "paired_main/b10_paced/hosts/sydney", "samples_ok": true, "full_replay_ms": {"10": 299.65476, "30": 844.393275, "100": 2909.182439}, "per_record_ms_L100": 29.091824390000003, "suffix50_per_record_ms": 28.292458, "last_record_ms": 24.321209, "incremental_ms": 23.902196, "create_p99_ms": 2436.474807, "vdf_ms_per_record_L100": 11.92072005, "share_pct": {"hex_serialization": 2.4, "json_serialization": 32.1, "other": 19.0, "signature_verification": 8.4, "vdf_verification": 38.2}, "crypto_pct": 46.6, "encoding_pct": 34.5}
+{"source": "paired_main/b15_paced/hosts/tokyo", "samples_ok": true, "full_replay_ms": {"10": 268.366365, "30": 819.906839, "100": 2841.706139}, "per_record_ms_L100": 28.41706139, "suffix50_per_record_ms": 27.953029, "last_record_ms": 25.122773, "incremental_ms": 24.681736, "create_p99_ms": 2367.010142, "vdf_ms_per_record_L100": 11.299379980000001, "share_pct": {"hex_serialization": 2.4, "json_serialization": 32.7, "other": 19.4, "signature_verification": 8.6, "vdf_verification": 36.9}, "crypto_pct": 45.5, "encoding_pct": 35.1}
+{"source": "paired_main/b19_paced/hosts/mumbai", "samples_ok": true, "full_replay_ms": {"10": 279.793269, "30": 845.175228, "100": 2895.983391}, "per_record_ms_L100": 28.95983391, "suffix50_per_record_ms": 28.24556122, "last_record_ms": 27.618681, "incremental_ms": 27.403939, "create_p99_ms": 2424.125641, "vdf_ms_per_record_L100": 11.849254080000001, "share_pct": {"hex_serialization": 2.4, "json_serialization": 32.2, "other": 19.0, "signature_verification": 8.4, "vdf_verification": 38.0}, "crypto_pct": 46.4, "encoding_pct": 34.5}
+RANGE full replay L10/30/100: (267.571661, 307.427478) (814.673209, 874.554743) (2804.335556, 2909.182439)
+RANGE per_record_ms_L100 (28.04335556, 29.091824390000003)
+RANGE suffix50_per_record_ms (27.18912876, 28.292458)
+RANGE last_record_ms (24.271875, 31.438718)
+RANGE incremental_ms (23.902196, 31.029345)
+RANGE create_p99_ms (2335.006005, 2436.474807)
+RANGE vdf_ms_per_record_L100 (10.90049366, 11.92072005)
+RANGE crypto_pct (44.8, 46.6)
+RANGE encoding_pct (34.5, 35.6)
+RANGE share vdf_verification (36.1, 38.2)
+RANGE share signature_verification (8.4, 8.7)
+RANGE share json_serialization (32.1, 33.1)
+RANGE share hex_serialization (2.4, 2.5)
+RANGE share other (19.0, 19.7)

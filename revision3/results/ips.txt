@@ -1,0 +1,7 @@
+virginia1 34.204.191.106
+virginia2 100.48.53.4
+virginia3 3.214.184.106
+ireland 18.201.11.232
+tokyo 13.112.217.186
+sydney 32.236.241.83
+mumbai 65.2.5.19

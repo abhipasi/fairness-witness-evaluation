@@ -1,0 +1,14 @@
+{
+  "runs": [
+    {
+      "directory": "d_w1024_r01",
+      "profile": "W1024",
+      "repetition": 1,
+      "stable": false,
+      "minimum_host_payloads_per_second": 68.26666666666667
+    }
+  ],
+  "replaced_attempts": [],
+  "rules_sha256": "db39ffc0df8382bc0bcca3433e7273c0b1ae5805d691a86d72e5176606ef9060",
+  "scope": "new seven-voter fixed-duration runs; not replacements inside the historical n=48 aggregate; no multi-run stability claim is computed"
+}

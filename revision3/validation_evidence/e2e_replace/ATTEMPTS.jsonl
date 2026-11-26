@@ -1,0 +1,1 @@
+{"run": "b00_paced", "replaced_attempt": 1, "previous_state": "failed", "previous_error": "remote worker failed on tokyo (worker failed, supervisor starting)", "archived_as": "failed_attempts/b00_paced_attempt1", "replacement_attempt": 2, "time_utc": "2026-11-22T07:20:20+00:00"}

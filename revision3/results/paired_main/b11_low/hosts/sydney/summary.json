@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "mode": "rounds",
+  "rounds": 270,
+  "measured_rounds": 250,
+  "unique_payloads": 256000,
+  "elapsed_seconds": 254.219557981,
+  "finalized_payloads_per_second": 1007.0035603599509,
+  "head": "c1012d3a363d0d8ce9c02ee7666352ed7fa788899c156984415396856876a715"
+}

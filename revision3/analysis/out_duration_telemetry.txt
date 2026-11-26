@@ -1,0 +1,37 @@
+d_w1024_r01 ireland   samples=1800 errors=0 gap_min=0.972 gap_max=1.039 empty_buckets=0
+d_w1024_r01 mumbai    samples=1800 errors=0 gap_min=0.974 gap_max=1.025 empty_buckets=0
+d_w1024_r01 sydney    samples=1800 errors=0 gap_min=0.975 gap_max=1.029 empty_buckets=0
+d_w1024_r01 tokyo     samples=1800 errors=0 gap_min=0.967 gap_max=1.043 empty_buckets=0
+d_w1024_r01 virginia1 samples=1800 errors=0 gap_min=0.976 gap_max=1.031 empty_buckets=0
+d_w1024_r01 virginia2 samples=1800 errors=0 gap_min=0.976 gap_max=1.034 empty_buckets=0
+d_w1024_r01 virginia3 samples=1800 errors=0 gap_min=0.976 gap_max=1.031 empty_buckets=0
+d_w1024_r02 ireland   samples=1800 errors=0 gap_min=0.970 gap_max=1.036 empty_buckets=0
+d_w1024_r02 mumbai    samples=1800 errors=0 gap_min=0.971 gap_max=1.036 empty_buckets=0
+d_w1024_r02 sydney    samples=1800 errors=0 gap_min=0.972 gap_max=1.028 empty_buckets=0
+d_w1024_r02 tokyo     samples=1800 errors=0 gap_min=0.976 gap_max=1.031 empty_buckets=0
+d_w1024_r02 virginia1 samples=1800 errors=0 gap_min=0.969 gap_max=1.041 empty_buckets=0
+d_w1024_r02 virginia2 samples=1800 errors=0 gap_min=0.981 gap_max=1.026 empty_buckets=0
+d_w1024_r02 virginia3 samples=1800 errors=0 gap_min=0.975 gap_max=1.026 empty_buckets=0
+d_w1024_r03 ireland   samples=1800 errors=0 gap_min=0.972 gap_max=1.032 empty_buckets=0
+d_w1024_r03 mumbai    samples=1800 errors=0 gap_min=0.965 gap_max=1.040 empty_buckets=0
+d_w1024_r03 sydney    samples=1800 errors=0 gap_min=0.971 gap_max=1.032 empty_buckets=0
+d_w1024_r03 tokyo     samples=1800 errors=0 gap_min=0.964 gap_max=1.047 empty_buckets=0
+d_w1024_r03 virginia1 samples=1800 errors=0 gap_min=0.977 gap_max=1.034 empty_buckets=0
+d_w1024_r03 virginia2 samples=1800 errors=0 gap_min=0.982 gap_max=1.031 empty_buckets=117
+d_w1024_r03 virginia3 samples=1800 errors=0 gap_min=0.975 gap_max=1.036 empty_buckets=0
+d_w1024_r04 ireland   samples=1800 errors=0 gap_min=0.972 gap_max=1.043 empty_buckets=0
+d_w1024_r04 mumbai    samples=1800 errors=0 gap_min=0.973 gap_max=1.026 empty_buckets=0
+d_w1024_r04 sydney    samples=1800 errors=0 gap_min=0.973 gap_max=1.038 empty_buckets=0
+d_w1024_r04 tokyo     samples=1800 errors=0 gap_min=0.979 gap_max=1.028 empty_buckets=0
+d_w1024_r04 virginia1 samples=1800 errors=0 gap_min=0.971 gap_max=1.036 empty_buckets=0
+d_w1024_r04 virginia2 samples=1800 errors=0 gap_min=0.974 gap_max=1.036 empty_buckets=0
+d_w1024_r04 virginia3 samples=1800 errors=0 gap_min=0.976 gap_max=1.034 empty_buckets=290
+d_w1024_r05 ireland   samples=1800 errors=0 gap_min=0.974 gap_max=1.029 empty_buckets=0
+d_w1024_r05 mumbai    samples=1800 errors=0 gap_min=0.975 gap_max=1.032 empty_buckets=0
+d_w1024_r05 sydney    samples=1800 errors=0 gap_min=0.974 gap_max=1.025 empty_buckets=0
+d_w1024_r05 tokyo     samples=1800 errors=0 gap_min=0.974 gap_max=1.036 empty_buckets=0
+d_w1024_r05 virginia1 samples=1800 errors=0 gap_min=0.978 gap_max=1.032 empty_buckets=0
+d_w1024_r05 virginia2 samples=1800 errors=0 gap_min=0.974 gap_max=1.026 empty_buckets=0
+d_w1024_r05 virginia3 samples=1800 errors=0 gap_min=0.980 gap_max=1.031 empty_buckets=0
+protocol rejections {('TIMEOUT', 'withheld'): 792}
+connection closures {'after_window': 91}

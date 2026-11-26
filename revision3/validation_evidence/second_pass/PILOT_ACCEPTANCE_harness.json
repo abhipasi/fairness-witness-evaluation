@@ -1,0 +1,106 @@
+{
+  "pass": false,
+  "failures": [
+    "d_w1024_r01: attempt state failed",
+    "disk: virginia1 has 23.1 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve",
+    "disk: virginia2 has 23.1 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve",
+    "disk: virginia3 has 23.1 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve",
+    "disk: ireland has 23.1 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve",
+    "disk: tokyo has 23.1 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve",
+    "disk: sydney has 23.1 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve",
+    "disk: mumbai has 23.1 GiB free; main campaign needs ~35.7 GiB plus a 50.4 GiB reserve",
+    "disk: controller has 22.3 GiB free; main campaign needs ~250.2 GiB"
+  ],
+  "notes": [
+    "b01_low/mumbai: measurement only 0.8 s; telemetry limits not assessable",
+    "d_w1024_r02: stability (not a pilot criterion) = False"
+  ],
+  "rules": {
+    "reach_failures": 0,
+    "unexpected_recovery_rounds": 0,
+    "missing_expected_recoveries": 0,
+    "capacity_events_any_phase": 0,
+    "connection_closures_during_measurement": 0,
+    "send_retries_during_measurement": 0,
+    "envelope_rejections_any_phase": 0,
+    "paired_protocol_rejections_during_measurement": 0,
+    "stop_barrier_timeouts": 0,
+    "max_queue_fraction": 0.8,
+    "max_future_buffer_fraction": 0.8,
+    "max_rss_fraction": 0.7,
+    "min_mem_available_fraction": 0.2,
+    "min_disk_free_bytes_during_run": 5368709120,
+    "duration_min_telemetry_coverage": 0.99,
+    "duration_max_telemetry_gap_seconds": 3.0,
+    "archive_overhead_factor": 1.55,
+    "disk_reserve_fraction": 0.2,
+    "disk_reserve_bytes": 5368709120
+  },
+  "rules_sha256": "cff4c256799ab414fda5996633f5462539b393432dabb093b166afb351927428",
+  "runs": [
+    {
+      "run": "b00_paced",
+      "T": 95000,
+      "rounds": 4,
+      "bytes_per_round_per_host": 153100.75,
+      "mean_round_seconds": 11.904347306,
+      "wall_seconds": 69.0,
+      "overhead_seconds": 21.382610776,
+      "unexpected_recovery_rounds": 0,
+      "expected_recoveries": 0
+    },
+    {
+      "run": "b00_low",
+      "T": 1000,
+      "rounds": 4,
+      "bytes_per_round_per_host": 149192.0,
+      "mean_round_seconds": 0.31252376925,
+      "wall_seconds": 20.0,
+      "overhead_seconds": 18.749904923,
+      "unexpected_recovery_rounds": 0,
+      "expected_recoveries": 0
+    },
+    {
+      "run": "b01_low",
+      "T": 1000,
+      "rounds": 4,
+      "bytes_per_round_per_host": 149300.75,
+      "mean_round_seconds": 0.25391673825,
+      "wall_seconds": 20.0,
+      "overhead_seconds": 18.984333047,
+      "unexpected_recovery_rounds": 0,
+      "expected_recoveries": 0
+    },
+    {
+      "run": "b01_paced",
+      "T": 95000,
+      "rounds": 4,
+      "bytes_per_round_per_host": 153100.75,
+      "mean_round_seconds": 11.752588586,
+      "wall_seconds": 68.0,
+      "overhead_seconds": 20.989645656,
+      "unexpected_recovery_rounds": 0,
+      "expected_recoveries": 0
+    },
+    {
+      "run": "d_w1024_r02",
+      "T": 95000,
+      "rounds": 18,
+      "bytes_per_round_per_host": 2090573.7777777778,
+      "mean_round_seconds": 13.524512262833333,
+      "wall_seconds": 275.0,
+      "overhead_seconds": 31.558779269000013,
+      "unexpected_recovery_rounds": 0,
+      "expected_recoveries": 1
+    }
+  ],
+  "projection": {
+    "paired_hours": 19.257281111108334,
+    "duration_hours": 3.6394393342103393,
+    "bytes_per_round_per_host": 2090573.7777777778,
+    "projected_bytes_per_host": 38382411916.55556,
+    "projected_controller_bytes": 268676883415.88892,
+    "note": "estimates from pilot timings; add setup and any recovery time"
+  },
+  "scope": "pilot engineering gate; pilot runs are not publication evidence"
+}

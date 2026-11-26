@@ -1,0 +1,39 @@
++ H=/home/claude/fw/e2e
++ P=/home/claude/fw/venv312/bin/python
++ cd /home/claude/fw/new
++ for x in k l
++ sed s#/srv/fwroot/fw_e2e_d#/srv/fwroot/fw_e2e_k# /home/claude/fw/e2e/inv.json
++ for x in k l
++ sed s#/srv/fwroot/fw_e2e_d#/srv/fwroot/fw_e2e_l# /home/claude/fw/e2e/inv.json
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_k.json deploy --out /home/claude/fw/e2e/deploy_k
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_l.json deploy --out /home/claude/fw/e2e/deploy_l
+++ python3 -c 'import hashlib;print(hashlib.sha256(b'\''e2e-fourth'\'').hexdigest())'
++ SEED=1b5d3e3d0fe924b057f5ab50d46dc2016b84422699a9bbd081c7a0ae9859fec2
++ rm -rf /home/claude/fw/e2e/k_pilot /home/claude/fw/e2e/k_main /home/claude/fw/e2e/l_main
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_k.json prepare --campaign /home/claude/fw/e2e/k_pilot --seed-hex 1b5d3e3d0fe924b057f5ab50d46dc2016b84422699a9bbd081c7a0ae9859fec2 --blocks 2 --batch 64 --warmup 1 --measured 3
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_k.json run --campaign /home/claude/fw/e2e/k_pilot --limit-seconds 1800 --min-free-gib 1 --pilot
+Validated b00_paced
+Validated b00_low
+Validated b01_low
+Validated b01_paced
++ python3 -
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_k.json prepare --campaign /home/claude/fw/e2e/k_main --seed-hex 1b5d3e3d0fe924b057f5ab50d46dc2016b84422699a9bbd081c7a0ae9859fec2 --blocks 2 --batch 64 --warmup 1 --measured 3
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_k.json run --campaign /home/claude/fw/e2e/k_main --limit-seconds 1800 --min-free-gib 1 --pilot-acceptance /home/claude/fw/e2e/k_accept.json
+Traceback (most recent call last):
+  File "/home/claude/fw/new/aws_run.py", line 623, in <module>
+    main()
+  File "/home/claude/fw/new/aws_run.py", line 615, in main
+    else: run_campaign(inv,a.campaign,a.limit_seconds,a.min_free_gib,a.max_runs,a.budget_hours,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/fw/new/aws_run.py", line 500, in run_campaign
+    raise ValueError(f'remote run directory {remote_name} already exists on {", ".join(clash)}: this '
+ValueError: remote run directory b00_paced already exists on virginia1, virginia2, virginia3, ireland, tokyo, sydney, mumbai: this deployment was used by another campaign; deploy to a fresh remote_base
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_l.json prepare --campaign /home/claude/fw/e2e/l_main --seed-hex 1b5d3e3d0fe924b057f5ab50d46dc2016b84422699a9bbd081c7a0ae9859fec2 --blocks 2 --batch 64 --warmup 1 --measured 3
++ /home/claude/fw/venv312/bin/python aws_run.py --inventory /home/claude/fw/e2e/inv_l.json run --campaign /home/claude/fw/e2e/l_main --limit-seconds 1800 --min-free-gib 1 --skip-reach --pilot-acceptance /home/claude/fw/e2e/k_accept.json
+Validated b00_paced
+Validated b00_low
+Validated b01_low
+Validated b01_paced
++ cat /home/claude/fw/e2e/l_main/AWS_STATUS.json
+{"state": "validated", "new_runs": 4, "run_states": ["validated", "validated", "validated", "validated"], "role": "main"}+ echo FOURTH_E2E_DONE
+FOURTH_E2E_DONE

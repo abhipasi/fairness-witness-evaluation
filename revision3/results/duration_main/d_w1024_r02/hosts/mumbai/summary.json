@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "mode": "duration",
+  "rounds": 371,
+  "stop_round": 371,
+  "run_started_ns": 67717595678671,
+  "window_start_ns": 68017783378076,
+  "window_end_ns": 69817783378076,
+  "window_seconds": 1800,
+  "measured_rounds": 280,
+  "unique_payloads": 286720,
+  "finalized_payloads_per_second": 159.2888888888889,
+  "head": "0d5eb58507521d7199383ed5a90890a4a1d03720c073efcaa59aa111346dd331"
+}
